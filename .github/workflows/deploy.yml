@@ -35,8 +35,18 @@ jobs:
           npm install --prefix "$qa" --ignore-scripts --no-save --no-package-lock --no-audit --no-fund playwright@1.56.1
           "$qa/node_modules/.bin/playwright" install --with-deps chromium
           preview="$RUNNER_TEMP/studio-preview"
-          mkdir -p "$preview"
-          ln -s "$GITHUB_WORKSPACE/build" "$preview/digital-platform-courses"
+          mkdir -p "$preview/digital-platform-courses"
+          cp -a "$GITHUB_WORKSPACE/build/." "$preview/digital-platform-courses/"
+          # Docusaurus trailingSlash:false emits .html; mirror the Academy
+          # directory-index aliases in the test preview only.
+          find "$preview/digital-platform-courses" -type f -name '*.html' ! -name index.html ! -name 404.html -print0 |
+            while IFS= read -r -d '' page; do
+              directory="${page%.html}"
+              if [ ! -f "$directory/index.html" ]; then
+                mkdir -p "$directory"
+                cp "$page" "$directory/index.html"
+              fi
+            done
           python3 -m http.server 4178 --bind 127.0.0.1 --directory "$preview" > "$RUNNER_TEMP/studio-http.log" 2>&1 &
           server=$!
           trap 'kill "$server" 2>/dev/null || true' EXIT
