@@ -25,6 +25,27 @@ jobs:
       - run: npm run validate:beginner
       - run: npm run typecheck
       - run: npm run build
+      - name: Verify static and hydrated learning studio controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          qa="$RUNNER_TEMP/studio-browser-qa"
+          mkdir -p "$qa"
+          printf '%s\n' '{"private":true,"name":"studio-browser-qa","version":"1.0.0"}' > "$qa/package.json"
+          npm install --prefix "$qa" --ignore-scripts --no-save --no-package-lock --no-audit --no-fund playwright@1.56.1
+          "$qa/node_modules/.bin/playwright" install --with-deps chromium
+          preview="$RUNNER_TEMP/studio-preview"
+          mkdir -p "$preview"
+          ln -s "$GITHUB_WORKSPACE/build" "$preview/digital-platform-courses"
+          python3 -m http.server 4178 --bind 127.0.0.1 --directory "$preview" > "$RUNNER_TEMP/studio-http.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:4178/digital-platform-courses/beginner/it-support/labs/lab-01/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:4178/digital-platform-courses/beginner/it-support/labs/lab-01/ >/dev/null
+          SKW_BROWSER_QA_ROOT="$qa" node scripts/test-studio-hydration.mjs
       - name: Install and verify Academy black transparent favicons
         uses: skunkworks-academy/www/.github/actions/search-favicons@67c4ab0d8f7c5dca50d54b8dad24174b0e41a39a
         with:

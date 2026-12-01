@@ -8,6 +8,8 @@ assert.ok(has('src/components/BeginnerMasteryQuiz/index.tsx'),'Missing interacti
 const studio=read('src/components/VisualLearningStudio/index.tsx'),wrapper=read('src/theme/DocItem/Content/index.tsx'),data=read('src/data/learningStudio.ts'),config=read('docusaurus.config.ts');
 assert.ok(studio.includes('aria-pressed') && studio.includes('role="status"'),'Studio interactions must be accessible');
 assert.ok(studio.includes('useBaseUrl'),'Course illustrations must use deployed base path');
+assert.ok(studio.includes('data-studio-ready={ready?')&&studio.includes('aria-busy={!ready}')&&studio.includes('useEffect(()=>{setReady(true)},[])'),'Studio must expose readiness after React mounts');
+assert.equal((studio.match(/<button disabled=\{!ready\}/g)||[]).length,(studio.match(/<button\b/g)||[]).length,'All studio controls must remain disabled until hydration is ready');
 assert.ok(wrapper.includes('VisualLearningStudio key=') && wrapper.includes('PageWorkbook key='),'Every learner page must remount an interactive visual studio and workbook');
 assert.ok(wrapper.includes('href="#learning-studio"')&&wrapper.includes('href="#page-workbook"'),'Learning page shortcuts missing');
 assert.ok(wrapper.includes('isCompletion=id.endsWith')&&wrapper.includes('isBeginner&&!isCompletion'),'Completion pages must not render interactive drills or workbooks after the course ends');

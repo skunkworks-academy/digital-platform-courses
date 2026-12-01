@@ -1,4 +1,4 @@
-import React,{useState} from 'react';
+import React,{useEffect,useState} from 'react';
 import {studioCourses} from '@site/src/data/learningStudio';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
@@ -17,6 +17,10 @@ export default function VisualLearningStudio({docId}:{docId:string}){
   const [turned,setTurned]=useState<Record<number,boolean>>({});
   const [choice,setChoice]=useState<number|null>(null);
   const [showProcess,setShowProcess]=useState(false);
+  // Static markup is visible before React attaches its event handlers.
+  // Do not advertise an actionable control until this instance has mounted.
+  const [ready,setReady]=useState(false);
+  useEffect(()=>{setReady(true)},[]);
   // Hooks must run unconditionally, including across client-side course navigation.
   const illustration=useBaseUrl('/img/learning-studio/'+slug+'.svg');
   if(!course||!scene)return null;
@@ -24,7 +28,8 @@ export default function VisualLearningStudio({docId}:{docId:string}){
   const cards=[c1,c2,c3];
   const isLab=parts[2]==='labs';
   const pageType=isLab?'Lab practice':rawModule?'Learning module':parts[2]==='assessment'?'Assessment support':'Guided learning';
-  return <section id="learning-studio" className="studio" aria-label={'Interactive learning studio for '+course.title} key={docId}>
+  return <section id="learning-studio" className="studio" data-studio-ready={ready?"true":"false"} aria-busy={!ready} aria-label={'Interactive learning studio for '+course.title} key={docId}>
+    <noscript><p>Enable JavaScript to use the interactive learning studio. The course reading material remains available.</p></noscript>
     <div className="studioHeader">
       <div className="studioHero">
         <div className="studioHeroCopy">
@@ -42,14 +47,14 @@ export default function VisualLearningStudio({docId}:{docId:string}){
       <ol className="studioFlow">
         {course.flow.map((step,i)=><li key={step}><span className="studioFlowNumber">STEP {i+1}</span><strong>{step}</strong></li>)}
       </ol>
-      <button type="button" className="studioReset" aria-expanded={showProcess} onClick={()=>setShowProcess(v=>!v)}>{showProcess?'Hide':'Show'} the worked approach</button>
+      <button disabled={!ready} type="button" className="studioReset" aria-expanded={showProcess} onClick={()=>setShowProcess(v=>!v)}>{showProcess?'Hide':'Show'} the worked approach</button>
       {showProcess&&<div className="studioEvidence"><strong>Worked approach:</strong> Start with the available facts. Work through <em>{course.flow[0]}</em>, then <em>{course.flow[1]}</em>. Record the observed outcome for <em>{course.flow[2]}</em>, together with evidence or an escalation note. Explain any unresolved uncertainty.</div>}
     </div>
     <div className="studioSection">
       <h3>Flip cards: concepts and examples</h3>
       <p className="studioIntro">Predict each answer before revealing it. Buttons work with Enter, Space, touch and mouse.</p>
       <div className="studioCardGrid">
-        {cards.map(([front,back],i)=><button key={front} className="studioFlip" type="button" aria-pressed={Boolean(turned[i])} aria-label={(turned[i]?'Hide explanation: ':'Reveal explanation for ')+front} onClick={()=>setTurned(current=>({...current,[i]:!current[i]}))}>
+        {cards.map(([front,back],i)=><button disabled={!ready} key={front} className="studioFlip" type="button" aria-pressed={Boolean(turned[i])} aria-label={(turned[i]?'Hide explanation: ':'Reveal explanation for ')+front} onClick={()=>setTurned(current=>({...current,[i]:!current[i]}))}>
           <span className="studioFlipIcon" aria-hidden="true">{i===0?'01':i===1?'02':'03'}</span>
           <span className="studioFlipTitle">{front}</span>
           <span className="studioFlipBody">{turned[i]?back:'Think about what this means in a real workplace.'}</span>
@@ -61,13 +66,13 @@ export default function VisualLearningStudio({docId}:{docId:string}){
       <h3>Make a decision</h3>
       <p><strong>{question}</strong></p>
       <div className="studioChoices" role="group" aria-label="Scenario answer choices">
-        {options.map((answer,i)=><button key={answer} type="button" className="studioChoice" aria-pressed={choice===i} onClick={()=>setChoice(i)}>{String.fromCharCode(65+i)}. {answer}</button>)}
+        {options.map((answer,i)=><button disabled={!ready} key={answer} type="button" className="studioChoice" aria-pressed={choice===i} onClick={()=>setChoice(i)}>{String.fromCharCode(65+i)}. {answer}</button>)}
       </div>
       {choice!==null&&<div className="studioFeedback" data-correct={choice===correct} role="status" aria-live="polite">
         <strong>{choice===correct?'Good decision.':'Try the evidence-led option.'}</strong> {explanation}
         {choice!==correct&&<p className="studioNote">Review the concept cards above and try another choice. A different answer can be selected without losing progress.</p>}
       </div>}
-      <button type="button" className="studioReset" onClick={()=>{setChoice(null);setTurned({});setShowProcess(false)}}>Reset this activity</button>
+      <button disabled={!ready} type="button" className="studioReset" onClick={()=>{setChoice(null);setTurned({});setShowProcess(false)}}>Reset this activity</button>
       <p className="studioSmallPrint">This is an ungraded practice activity. Answers are not transmitted or stored as an official assessment.</p>
     </div>
   </section>;
