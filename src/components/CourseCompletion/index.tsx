@@ -53,7 +53,7 @@ export default function CourseCompletion({slug}:Props){
      <div className="academyCompletionSeal" aria-hidden="true">SW<span>Academy</span></div>
      <div>
        <h3>Certificate of Course Completion & digital badge</h3>
-       {selfReady?<p>Your browser indicates that you have prepared the learning evidence. <strong>An authorised Academy reviewer must still verify each independent assessment, its critical safety checks, learner identity and result</strong> before an official certificate or badge can be issued.</p>:
+       {selfReady?<p>Your browser indicates that you have prepared the learning evidence. <strong>An authorised Academy reviewer must still verify each independent assessment, its applicable critical checks, learner identity and result</strong> before an official certificate or badge can be issued.</p>:
        <p>Certificate and badge issuance is locked until a successful assessment and authorised Academy review. No browser-only progress can create an official award.</p>}
        <label htmlFor="completion-display-name">Name for your reviewer request (optional; never used to self-issue a certificate)</label>
        <input id="completion-display-name" type="text" autoComplete="name" maxLength={120} value={name} onChange={e=>setName(e.target.value)} placeholder="Your name"/>

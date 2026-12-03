@@ -14,7 +14,7 @@
 
 Every course has **six lessons**, **three practical labs**, a twelve-question knowledge check with feedback, **five independent practical assessments**, a course guide, references and interactive five-item before/after learning diagnostics. Each assessment supplies its own fictional inputs and is submitted, marked and retried separately. A local browser checklist allows students to mark module, lab and individual assessment preparation.
 
-The five activities offer 15, 25, 25, 20 and 15 marks. Each requires at least 70% using whole marks (11, 18, 18, 14 and 11 respectively), plus every applicable critical safety check. Scores are not pooled to compensate for an unsuccessful activity. The knowledge threshold remains 10/12. Browser progress is formative and cannot issue a verified award.
+The five activities offer 15, 25, 25, 20 and 15 marks. Each requires at least 70% using whole marks (11, 18, 18, 14 and 11 respectively), plus every applicable critical check. Scores are not pooled to compensate for an unsuccessful activity. The knowledge threshold remains 10/12. Browser progress is formative and cannot issue a verified award.
 
 ## Course operations
 
