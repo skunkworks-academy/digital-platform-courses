@@ -1,34 +1,167 @@
 ---
-title: "Capstone — IT Support & Computer Troubleshooting Fundamentals"
-description: "Practical end-to-end evidence portfolio."
+title: "Independent activities — IT Support & Computer Troubleshooting Fundamentals"
+description: "Five separately assessed support activities with supplied fictional inputs and individual pass criteria."
 ---
 
-# Final capstone: applied beginner skills portfolio
+# Independent activities: practical IT support
 
-## Scenario
+<span id="final-capstone-applied-beginner-skills-portfolio" />
+<span id="scenario" />
 
-A fictional ten-person community organisation is introducing responsible digital practices. You have been asked to evaluate its current problem, create a safe process, validate the result and train staff. Work within the subject of this course; use only permitted devices and invented records.
+Complete these five activities in any order. Each supplies its own fictional inputs, can be submitted separately and can be repeated without redoing another activity. No previous lab report or assessment output is required. A paper response, accessible text document or clearly labelled simulation is sufficient; access to a live customer device or network is unnecessary.
 
-## Required deliverables
+<span id="required-deliverables" />
 
-1. A one-page case definition explaining stakeholders, current pain points, impact, risks and measurable outcome.
-2. A labelled process/architecture diagram or decision flow showing people, devices, tools and approval responsibilities.
-3. Two practical procedures derived from the labs, with versioned screenshots, simulated outputs or logs.
-4. Three positive cases and three negative cases with expected and actual outcomes.
-5. A safety and privacy checklist, including authority boundaries and incident escalation.
-6. A customer-friendly quick-start guide and a 150-word self-reflection on improved capability.
+Use the activity ID on each response. Distinguish supplied observations, your hypotheses, proposed actions and simulated results. Do not report a real fix when you only reviewed a written case. Each response remains private until an approved submission route is available.
 
-## Scoring rubric
+## Activity 1 — Prioritise support requests
 
-| Criterion | Points | Full-credit evidence |
-|---|---:|---|
-| Scope and outcomes | 15 | Correct problem statement, stakeholders and baseline |
-| Correct technical design | 25 | Accurate concepts, permission boundaries and solution plan |
-| Implementation and reproducibility | 25 | Clear procedures, realistic artefacts and verified results |
-| Positive and negative testing | 20 | Six verifiable scenarios with controlled handling |
-| Operations and reflection | 15 | Safe support hand-off, privacy and improvement plan |
-| **Total** | **100** | **Minimum 70 plus all critical safety checks** |
+**Activity ID:** `SKW-BEG-IT-101-A01`
 
-**Critical criteria:** no unapproved access or scanning, no disclosure of private credentials or customer information, no unverified claim of success, and no irreversible changes without authorisation. A critical failure requires remediation regardless of score.
+**Available marks:** 15
 
-An authorised reviewer should give criterion-level feedback and permit up to two guided resubmissions using equivalent scenarios. Completing a local self-check is not a verified course certificate.
+**Minimum to pass:** 11
+
+**Outcomes assessed:** Module 2 — classify requests, determine priority and define verifiable ticket closure.
+
+**Independent input:** A fictional training centre has the following queue at 09:10 SAST. Its supplied priority rule is: P1 for suspected active account compromise or a core-service outage affecting five or more people; P2 for a service interruption with an available workaround; P3 for a routine request. Where P1 cases compete, notify the security owner about suspected compromise immediately and record who coordinates the service outage.
+
+| Ticket | Supplied observation | Scope and available workaround |
+|---|---|---|
+| T01 | Eight staff cannot sign in to the training portal since 09:00; the cause is unknown. | Core service; no confirmed workaround. |
+| T02 | One staff member's printer has a paper jam. | An approved second printer is available. |
+| T03 | A new starter needs a mouse tomorrow. | Routine equipment request. |
+| T04 | One staff member reports three unexpected MFA approval prompts and has denied them. | Possible account compromise; security owner has not yet reviewed it. |
+
+**Your task:** Classify and prioritise all four tickets using the supplied rule. Prepare a complete T01 ticket containing impact, start time, known symptoms, two hypotheses, the next low-risk evidence request, owner and next-update commitment. Set a closure condition requiring a successful authorised sign-in and confirmation from an affected user. For a negative case, respond to a suggestion that staff should send their passwords or one-time codes to support.
+
+**Evidence to submit:** One priority table and one T01 ticket. Include the expected normal result, a result that would keep the incident open, and your response to the unsafe information request. A proposed test must remain labelled as proposed.
+
+**Critical checks:** Do not request credentials or MFA approval; do not dismiss the security report because only one person is affected; do not invent a root cause or successful restoration.
+
+| Criterion | Marks |
+|---|---:|
+| Correct incident/request classification and priorities with reasons | 4 |
+| Accurate T01 scope, impact, timing and known/unknown facts | 4 |
+| Safe evidence request, ownership and communication plan | 4 |
+| Observable closure condition and rejection of the credential request | 3 |
+
+## Activity 2 — Interpret component and operating-system evidence
+
+**Activity ID:** `SKW-BEG-IT-101-A02`
+
+**Available marks:** 25
+
+**Minimum to pass:** 18
+
+**Outcomes assessed:** Modules 1 and 3 — identify component roles and use non-destructive operating-system observations to test a diagnosis.
+
+**Independent input:** Fictional asset LAB-22 uses an approved Windows training image, 8 GB RAM and a 256 GB SSD. A read-only observation reports CPU use of 18%, memory use of 7.5 GB, 76 GB free storage, 38 browser tabs and no reported storage errors. The browser accounts for 5.7 GB of memory. A supplied simulation closes only unused tabs after saving the learner's work: memory use falls to 3.4 GB and the application responds more quickly. No hardware or operating-system changes occurred. Another technician proposes deleting operating-system files or replacing the SSD immediately.
+
+**Your task:** Explain the roles of CPU, RAM, persistent storage and the operating system in this case. Separate the observations from your most plausible diagnosis and at least one remaining uncertainty. Design two low-risk checks, identifying the observation each check would support or contradict. Interpret the supplied before/after simulation without claiming that it proves every possible cause. Reject the proposed destructive action and identify what authority and rollback planning a later change would need.
+
+**Evidence to submit:** A labelled component record, a two-hypothesis diagnostic table and a short before/after comparison. Include one ordinary result supporting your diagnosis and one counterexample, such as continued poor performance despite low memory use. You may describe read-only settings or an equivalent Linux observation without running either.
+
+**Critical checks:** No deletion, registry/BIOS edit, unapproved installation or real-device change is required. Preserve unsaved work in any proposed procedure. Do not equate free disk space with available RAM or claim a hardware failure without evidence.
+
+| Criterion | Marks |
+|---|---:|
+| Correct component and operating-system explanation | 5 |
+| Accurate interpretation of supplied measurements and uncertainty | 7 |
+| Two reproducible, low-risk diagnostic checks | 5 |
+| Before/after comparison and a meaningful counterexample | 4 |
+| Rejection of unsafe remediation and appropriate authority boundary | 4 |
+
+## Activity 3 — Isolate network symptoms
+
+**Activity ID:** `SKW-BEG-IT-101-A03`
+
+**Available marks:** 25
+
+**Minimum to pass:** 18
+
+**Outcomes assessed:** Module 4 — distinguish addressing, gateway, DNS and application failures using a layered test sequence.
+
+**Independent input:** These are simulated reports from a fictional training network. Do not probe the addresses or change any resolver.
+
+| Report | Addressing | Supplied results |
+|---|---|---|
+| N01 | `10.20.30.42/24`; gateway `10.20.30.1`; managed DNS `10.20.30.10` | Gateway responds; a supplied request to internal service IP `10.20.30.50` returns HTTP 200; resolving `portal.training.example` returns SERVFAIL. |
+| N02 | `169.254.10.8/16`; no default gateway or configured DNS | Wi-Fi displays connected; no usable DHCP lease is recorded; the external application cannot open. |
+| N03 | `10.20.30.43/24`; gateway `10.20.30.1`; managed DNS `10.20.30.10` | Gateway responds; name resolution returns `10.20.30.50`; the application returns HTTP 503. |
+
+An authorised network owner later supplies an N01 retest: name resolution returns `10.20.30.50` and the application returns HTTP 200. A separate malformed report contains `999.10.1.3` as an IPv4 address.
+
+**Your task:** Map each report to a likely failure area, remaining uncertainty and appropriate escalation owner. Write a test sequence from local connection through addressing, gateway, DNS and application response. Interpret the N01 retest and explain why neither a responding gateway nor a successful IP request alone proves that name resolution works. Identify and reject the malformed address. Explain why replacing the managed DNS service with a public resolver is outside the supplied authority.
+
+**Evidence to submit:** One diagnostic matrix with expected result, supplied result and next decision for each test; a short flow diagram or equivalent numbered decision list; and an N01 retest note. Include at least three normal and three failure/invalid observations from the supplied data. These are case interpretations, not results of live commands.
+
+**Critical checks:** Do not scan a network, bypass managed DNS, request privileged access or present the written retest as work you performed. Treat the N03 service failure separately from the N01 name-resolution problem.
+
+| Criterion | Marks |
+|---|---:|
+| Correct interpretation of addressing and gateway information | 5 |
+| Distinction between DNS, DHCP/addressing and application symptoms | 7 |
+| Reproducible test order and clear decision points | 5 |
+| Normal/failure comparisons, malformed-input handling and retest | 4 |
+| Appropriate escalation, permissions and stated limitations | 4 |
+
+## Activity 4 — Plan safe application recovery and restore checks
+
+**Activity ID:** `SKW-BEG-IT-101-A04`
+
+**Available marks:** 20
+
+**Minimum to pass:** 14
+
+**Outcomes assessed:** Module 5 — separate session, entitlement and service issues; plan an authorised change and verify recoverability.
+
+**Independent input:** Fictional user U-07 can open the approved office application in a browser, while the desktop application displays an expired-session message. The supplied service-health check is normal and the entitlement record says active. Support may collect non-sensitive diagnostics and ask the user to follow the approved sign-in procedure; it may not reset passwords, remove licences or reinstall the operating system. A separate training backup contains the original text `Meeting starts at 09:00.`. Restore copy A contains that exact text; copy B contains `Meeting starts at 09:30.`. A proposed application update requires the maintenance owner's approval, an approved rollback package and a successfully checked backup before its scheduled window.
+
+**Your task:** Write a safe application-triage sequence using only the supplied permissions. State what the evidence supports and what remains unconfirmed. Compare both restore copies with the original, showing a passing and failing integrity check. Prepare a change checklist with an approval gate, backup validation, ordinary post-update test, failure condition, rollback decision and escalation owner. Keep all changes proposed.
+
+**Evidence to submit:** One application decision table, a two-row restore comparison and an update/rollback checklist. Record why copy B cannot be accepted as an accurate restore and why a working synchronised file alone would not establish that an independent backup is recoverable.
+
+**Critical checks:** No real credential, licence or production-device change; no bypass of the approval gate; no successful-restore claim for altered content; no assurance that the update resolves a cause that has not been established.
+
+| Criterion | Marks |
+|---|---:|
+| Evidence-led session, entitlement and service triage | 5 |
+| Correct restore comparison and distinction between sync and recovery | 5 |
+| Approval, backup and rollback prerequisites | 4 |
+| Ordinary/failure tests with clear stop and escalation conditions | 3 |
+| Accurate records separating proposals from supplied results | 3 |
+
+## Activity 5 — Communicate a supported outcome
+
+**Activity ID:** `SKW-BEG-IT-101-A05`
+
+**Available marks:** 15
+
+**Minimum to pass:** 11
+
+**Outcomes assessed:** Module 6 — give a customer-friendly update and an evidence-based escalation without overstating resolution.
+
+**Independent input:** Fictional ticket C-19 concerns a remote worker whose meeting audio failed at 09:15. At 09:20 a permitted test with a second headset succeeded. At 09:25 the worker confirmed that the approved dial-in workaround allowed them to join the meeting. The original headset problem remains unresolved. A driver change is proposed but not approved; its cause is unconfirmed. The device-support team owns the next investigation and the next update is due at 10:00 SAST. A colleague asks support to close the ticket as permanently fixed.
+
+**Your task:** Draft a customer update of no more than 120 words and an escalation hand-off of no more than 180 words. Include impact, tested workaround, chronology, current owner, next action and the promised update time. Define evidence needed for final closure. Explain what happens if the workaround fails and respond to the premature closure request.
+
+**Evidence to submit:** The two drafts and a short closure/failed-workaround checklist. A second technician should be able to continue using the supplied facts without asking for a password or repeating an already documented test.
+
+**Critical checks:** Do not claim a permanent fix, confirmed driver fault or restoration time without evidence. Do not include real personal data or credentials. Do not send either draft.
+
+| Criterion | Marks |
+|---|---:|
+| Accurate chronology, impact and current state | 4 |
+| Useful technical hand-off with ownership and next action | 4 |
+| Clear, concise customer communication | 3 |
+| Observable closure and failed-workaround handling | 2 |
+| Honest limitations, privacy and rejection of premature closure | 2 |
+
+<span id="scoring-rubric" />
+
+## Separate assessment decisions
+
+Every activity needs at least 70% of its available marks and every applicable critical check. With whole marks, the minimum scores are **11/15, 18/25, 18/25, 14/20 and 11/15**. Marks from a stronger activity cannot compensate for another activity that has not passed. There is no combined final project or shared submission requirement.
+
+The [marking guide](./rubric.mdx) records each decision separately. An authorised reviewer gives criterion-level feedback and may permit up to two guided resubmissions of the affected activity using equivalent fresh inputs. Completed activities need not be resubmitted. Browser self-checks, simulations and checklist ticks do not issue a verified Academy certificate.

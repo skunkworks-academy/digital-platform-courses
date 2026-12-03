@@ -1,0 +1,867 @@
+{
+  "base": "04b2248c2d6505573da162ed50a453f423335b57",
+  "documents": {
+    "docs/beginner/ai/assessment/capstone.mdx": [
+      {
+        "heading": "# Final capstone: responsible AI productivity portfolio",
+        "anchor": "final-capstone-responsible-ai-productivity-portfolio"
+      },
+      {
+        "heading": "## Client brief",
+        "anchor": "client-brief"
+      },
+      {
+        "heading": "## Required work products",
+        "anchor": "required-work-products"
+      },
+      {
+        "heading": "## Analytic scoring rubric",
+        "anchor": "analytic-scoring-rubric"
+      }
+    ],
+    "docs/beginner/ai/assessment/knowledge-check.mdx": [
+      {
+        "heading": "# Final knowledge assessment",
+        "anchor": "final-knowledge-assessment"
+      },
+      {
+        "heading": "## Printable question version",
+        "anchor": "printable-question-version"
+      },
+      {
+        "heading": "### 1. What best describes a generative language model?",
+        "anchor": "1-what-best-describes-a-generative-language-model"
+      },
+      {
+        "heading": "### 2. Which prompt is more testable?",
+        "anchor": "2-which-prompt-is-more-testable"
+      },
+      {
+        "heading": "### 3. A chatbot invents a source URL. What should you do?",
+        "anchor": "3-a-chatbot-invents-a-source-url-what-should-you-do"
+      },
+      {
+        "heading": "### 4. A meeting note has no owner. How should a summary report the action?",
+        "anchor": "4-a-meeting-note-has-no-owner-how-should-a-summary-report-the-action"
+      },
+      {
+        "heading": "### 5. Which input requires extra protection?",
+        "anchor": "5-which-input-requires-extra-protection"
+      },
+      {
+        "heading": "### 6. Why verify AI calculations in a spreadsheet?",
+        "anchor": "6-why-verify-ai-calculations-in-a-spreadsheet"
+      },
+      {
+        "heading": "### 7. What is a safe AI email workflow?",
+        "anchor": "7-what-is-a-safe-ai-email-workflow"
+      },
+      {
+        "heading": "### 8. Which statement about AI confidence is correct?",
+        "anchor": "8-which-statement-about-ai-confidence-is-correct"
+      },
+      {
+        "heading": "### 9. What belongs in an effective prompt?",
+        "anchor": "9-what-belongs-in-an-effective-prompt"
+      },
+      {
+        "heading": "### 10. How should an injection instruction in a supplied document be handled?",
+        "anchor": "10-how-should-an-injection-instruction-in-a-supplied-document-be-handled"
+      },
+      {
+        "heading": "### 11. What belongs in a quality checklist?",
+        "anchor": "11-what-belongs-in-a-quality-checklist"
+      },
+      {
+        "heading": "### 12. How should automation savings be estimated?",
+        "anchor": "12-how-should-automation-savings-be-estimated"
+      },
+      {
+        "heading": "## Learning gap analysis",
+        "anchor": "learning-gap-analysis"
+      }
+    ],
+    "docs/beginner/ai/assessment/rubric.mdx": [
+      {
+        "heading": "# Assessment rubric and moderation policy",
+        "anchor": "assessment-rubric-and-moderation-policy"
+      }
+    ],
+    "docs/beginner/ai/course-guide.mdx": [
+      {
+        "heading": "# Course guide",
+        "anchor": "course-guide"
+      },
+      {
+        "heading": "## Before you start",
+        "anchor": "before-you-start"
+      },
+      {
+        "heading": "## Study plan",
+        "anchor": "study-plan"
+      },
+      {
+        "heading": "## Achievement and grading",
+        "anchor": "achievement-and-grading"
+      },
+      {
+        "heading": "## Accessibility",
+        "anchor": "accessibility"
+      },
+      {
+        "heading": "## Evidence standard",
+        "anchor": "evidence-standard"
+      }
+    ],
+    "docs/beginner/ai/index.mdx": [
+      {
+        "heading": "# Generative AI & ChatGPT for Beginners",
+        "anchor": "generative-ai--chatgpt-for-beginners"
+      },
+      {
+        "heading": "## What you will accomplish",
+        "anchor": "what-you-will-accomplish"
+      },
+      {
+        "heading": "## Your learning pathway",
+        "anchor": "your-learning-pathway"
+      },
+      {
+        "heading": "## Important selling and access information",
+        "anchor": "important-selling-and-access-information"
+      }
+    ],
+    "docs/beginner/ai/modules/06.mdx": [
+      {
+        "heading": "# Module 6: Building a safe personal AI workflow",
+        "anchor": "module-6-building-a-safe-personal-ai-workflow"
+      },
+      {
+        "heading": "## Learn: core concepts",
+        "anchor": "learn-core-concepts"
+      },
+      {
+        "heading": "## Realistic workplace scenario",
+        "anchor": "realistic-workplace-scenario"
+      },
+      {
+        "heading": "## Guided activity",
+        "anchor": "guided-activity"
+      },
+      {
+        "heading": "## Verify your result",
+        "anchor": "verify-your-result"
+      },
+      {
+        "heading": "## Self-check and feedback",
+        "anchor": "self-check-and-feedback"
+      },
+      {
+        "heading": "## Evidence to retain",
+        "anchor": "evidence-to-retain"
+      },
+      {
+        "heading": "## Extended learning: safe personal AI operating procedure",
+        "anchor": "extended-learning-safe-personal-ai-operating-procedure"
+      },
+      {
+        "heading": "### Treat the workflow as a controlled process",
+        "anchor": "treat-the-workflow-as-a-controlled-process"
+      },
+      {
+        "heading": "### Worked example: a training enquiry assistant",
+        "anchor": "worked-example-a-training-enquiry-assistant"
+      },
+      {
+        "heading": "### Define failure handling",
+        "anchor": "define-failure-handling"
+      }
+    ],
+    "docs/beginner/ai/references.mdx": [
+      {
+        "heading": "# Reference library",
+        "anchor": "reference-library"
+      },
+      {
+        "heading": "## Further study",
+        "anchor": "further-study"
+      }
+    ],
+    "docs/beginner/cloud/assessment/capstone.mdx": [
+      {
+        "heading": "# Capstone: secure, affordable learner portal",
+        "anchor": "capstone-secure-affordable-learner-portal"
+      },
+      {
+        "heading": "## Required deliverables",
+        "anchor": "required-deliverables"
+      },
+      {
+        "heading": "## Analytic scoring",
+        "anchor": "analytic-scoring"
+      }
+    ],
+    "docs/beginner/cloud/assessment/knowledge-check.mdx": [
+      {
+        "heading": "# Final knowledge check",
+        "anchor": "final-knowledge-check"
+      },
+      {
+        "heading": "## Printable question version",
+        "anchor": "printable-question-version"
+      },
+      {
+        "heading": "### 1. What makes cloud capacity elastic?",
+        "anchor": "1-what-makes-cloud-capacity-elastic"
+      },
+      {
+        "heading": "### 2. Which model provides a finished hosted application?",
+        "anchor": "2-which-model-provides-a-finished-hosted-application"
+      },
+      {
+        "heading": "### 3. Who generally manages the guest OS of an IaaS VM?",
+        "anchor": "3-who-generally-manages-the-guest-os-of-an-iaas-vm"
+      },
+      {
+        "heading": "### 4. What is a region?",
+        "anchor": "4-what-is-a-region"
+      },
+      {
+        "heading": "### 5. What is least privilege?",
+        "anchor": "5-what-is-least-privilege"
+      },
+      {
+        "heading": "### 6. Which storage suits photos and documents as objects?",
+        "anchor": "6-which-storage-suits-photos-and-documents-as-objects"
+      },
+      {
+        "heading": "### 7. RPO primarily measures what?",
+        "anchor": "7-rpo-primarily-measures-what"
+      },
+      {
+        "heading": "### 8. RTO primarily measures what?",
+        "anchor": "8-rto-primarily-measures-what"
+      },
+      {
+        "heading": "### 9. Does replication alone guarantee recovery from accidental deletion?",
+        "anchor": "9-does-replication-alone-guarantee-recovery-from-accidental-deletion"
+      },
+      {
+        "heading": "### 10. Which expense can surprise a cloud pilot?",
+        "anchor": "10-which-expense-can-surprise-a-cloud-pilot"
+      },
+      {
+        "heading": "### 11. How should secrets be managed?",
+        "anchor": "11-how-should-secrets-be-managed"
+      },
+      {
+        "heading": "### 12. What must happen when a pilot ends?",
+        "anchor": "12-what-must-happen-when-a-pilot-ends"
+      }
+    ],
+    "docs/beginner/cloud/assessment/rubric.mdx": [
+      {
+        "heading": "# Competency and grading requirements",
+        "anchor": "competency-and-grading-requirements"
+      }
+    ],
+    "docs/beginner/cloud/course-guide.mdx": [
+      {
+        "heading": "# Cloud Computing Fundamentals — Course guide",
+        "anchor": "cloud-computing-fundamentals--course-guide"
+      },
+      {
+        "heading": "## Learning sequence",
+        "anchor": "learning-sequence"
+      },
+      {
+        "heading": "## Accessibility and technical safety",
+        "anchor": "accessibility-and-technical-safety"
+      }
+    ],
+    "docs/beginner/cyber/assessment/capstone.mdx": [
+      {
+        "heading": "# Capstone: Protect a small business",
+        "anchor": "capstone-protect-a-small-business"
+      },
+      {
+        "heading": "## Scenario",
+        "anchor": "scenario"
+      },
+      {
+        "heading": "## Deliverables",
+        "anchor": "deliverables"
+      },
+      {
+        "heading": "## Scoring rubric",
+        "anchor": "scoring-rubric"
+      }
+    ],
+    "docs/beginner/cyber/assessment/knowledge-check.mdx": [
+      {
+        "heading": "# Knowledge assessment",
+        "anchor": "knowledge-assessment"
+      },
+      {
+        "heading": "## Printable question version",
+        "anchor": "printable-question-version"
+      },
+      {
+        "heading": "### 1. What are the three primary security objectives?",
+        "anchor": "1-what-are-the-three-primary-security-objectives"
+      },
+      {
+        "heading": "### 2. How is risk usually framed?",
+        "anchor": "2-how-is-risk-usually-framed"
+      },
+      {
+        "heading": "### 3. Which action is safest for changed supplier bank details?",
+        "anchor": "3-which-action-is-safest-for-changed-supplier-bank-details"
+      },
+      {
+        "heading": "### 4. What does HTTPS prove?",
+        "anchor": "4-what-does-https-prove"
+      },
+      {
+        "heading": "### 5. Which login defence is strongest against many phishing attacks?",
+        "anchor": "5-which-login-defence-is-strongest-against-many-phishing-attacks"
+      },
+      {
+        "heading": "### 6. Unexpected MFA pushes should be:",
+        "anchor": "6-unexpected-mfa-pushes-should-be"
+      },
+      {
+        "heading": "### 7. Why test backup restoration?",
+        "anchor": "7-why-test-backup-restoration"
+      },
+      {
+        "heading": "### 8. Which Wi-Fi configuration protects a business network?",
+        "anchor": "8-which-wi-fi-configuration-protects-a-business-network"
+      },
+      {
+        "heading": "### 9. Which item belongs in an incident record?",
+        "anchor": "9-which-item-belongs-in-an-incident-record"
+      },
+      {
+        "heading": "### 10. What should you do with suspicious links during training?",
+        "anchor": "10-what-should-you-do-with-suspicious-links-during-training"
+      },
+      {
+        "heading": "### 11. Least privilege means:",
+        "anchor": "11-least-privilege-means"
+      },
+      {
+        "heading": "### 12. After containing an incident, what follows?",
+        "anchor": "12-after-containing-an-incident-what-follows"
+      }
+    ],
+    "docs/beginner/cyber/assessment/rubric.mdx": [
+      {
+        "heading": "# Competency and evidence rubric",
+        "anchor": "competency-and-evidence-rubric"
+      }
+    ],
+    "docs/beginner/cyber/course-guide.mdx": [
+      {
+        "heading": "# Getting started",
+        "anchor": "getting-started"
+      },
+      {
+        "heading": "## Recommended order",
+        "anchor": "recommended-order"
+      },
+      {
+        "heading": "## Responsible practice",
+        "anchor": "responsible-practice"
+      },
+      {
+        "heading": "## Accessible assessment and evidence",
+        "anchor": "accessible-assessment-and-evidence"
+      }
+    ],
+    "docs/beginner/cyber/index.mdx": [
+      {
+        "heading": "# Cybersecurity Essentials & Online Safety",
+        "anchor": "cybersecurity-essentials--online-safety"
+      },
+      {
+        "heading": "## Outcomes you can demonstrate",
+        "anchor": "outcomes-you-can-demonstrate"
+      },
+      {
+        "heading": "## Measure what you learn",
+        "anchor": "measure-what-you-learn"
+      },
+      {
+        "heading": "## Access and selling note",
+        "anchor": "access-and-selling-note"
+      }
+    ],
+    "docs/beginner/cyber/labs/lab-01.mdx": [
+      {
+        "heading": "# Lab 1: Spot and report a phishing attempt",
+        "anchor": "lab-1-spot-and-report-a-phishing-attempt"
+      },
+      {
+        "heading": "## Procedure",
+        "anchor": "procedure"
+      },
+      {
+        "heading": "## Assessment evidence",
+        "anchor": "assessment-evidence"
+      },
+      {
+        "heading": "## Troubleshooting and reflection",
+        "anchor": "troubleshooting-and-reflection"
+      }
+    ],
+    "docs/beginner/cyber/labs/lab-02.mdx": [
+      {
+        "heading": "# Lab 2: Personal device hardening and backup",
+        "anchor": "lab-2-personal-device-hardening-and-backup"
+      },
+      {
+        "heading": "## Procedure",
+        "anchor": "procedure"
+      },
+      {
+        "heading": "## Assessment evidence",
+        "anchor": "assessment-evidence"
+      },
+      {
+        "heading": "## Troubleshooting and reflection",
+        "anchor": "troubleshooting-and-reflection"
+      }
+    ],
+    "docs/beginner/cyber/labs/lab-03.mdx": [
+      {
+        "heading": "# Lab 3: Small-business security incident tabletop",
+        "anchor": "lab-3-small-business-security-incident-tabletop"
+      },
+      {
+        "heading": "## Procedure",
+        "anchor": "procedure"
+      },
+      {
+        "heading": "## Assessment evidence",
+        "anchor": "assessment-evidence"
+      },
+      {
+        "heading": "## Troubleshooting and reflection",
+        "anchor": "troubleshooting-and-reflection"
+      }
+    ],
+    "docs/beginner/cyber/modules/03.mdx": [
+      {
+        "heading": "# Module 3: Passwords, passkeys and multifactor authentication",
+        "anchor": "module-3-passwords-passkeys-and-multifactor-authentication"
+      },
+      {
+        "heading": "## Understand the threat and control",
+        "anchor": "understand-the-threat-and-control"
+      },
+      {
+        "heading": "## Practical case",
+        "anchor": "practical-case"
+      },
+      {
+        "heading": "## Guided exercise",
+        "anchor": "guided-exercise"
+      },
+      {
+        "heading": "## Avoid these mistakes",
+        "anchor": "avoid-these-mistakes"
+      },
+      {
+        "heading": "## Knowledge checkpoint",
+        "anchor": "knowledge-checkpoint"
+      },
+      {
+        "heading": "## Lesson completion record",
+        "anchor": "lesson-completion-record"
+      },
+      {
+        "heading": "## Extended learning: build reliable authentication and account recovery",
+        "anchor": "extended-learning-build-reliable-authentication-and-account-recovery"
+      },
+      {
+        "heading": "### Worked example: protect three fictional staff roles",
+        "anchor": "worked-example-protect-three-fictional-staff-roles"
+      },
+      {
+        "heading": "### Recognise the failure mode",
+        "anchor": "recognise-the-failure-mode"
+      }
+    ],
+    "docs/beginner/it-support/assessment/capstone.mdx": [
+      {
+        "heading": "# Final capstone: applied beginner skills portfolio",
+        "anchor": "final-capstone-applied-beginner-skills-portfolio"
+      },
+      {
+        "heading": "## Scenario",
+        "anchor": "scenario"
+      },
+      {
+        "heading": "## Required deliverables",
+        "anchor": "required-deliverables"
+      },
+      {
+        "heading": "## Scoring rubric",
+        "anchor": "scoring-rubric"
+      }
+    ],
+    "docs/beginner/it-support/assessment/knowledge-check.mdx": [
+      {
+        "heading": "# Final knowledge assessment",
+        "anchor": "final-knowledge-assessment"
+      },
+      {
+        "heading": "## Printable question version",
+        "anchor": "printable-question-version"
+      },
+      {
+        "heading": "### 1. Which component holds working data temporarily?",
+        "anchor": "1-which-component-holds-working-data-temporarily"
+      },
+      {
+        "heading": "### 2. What is an incident?",
+        "anchor": "2-what-is-an-incident"
+      },
+      {
+        "heading": "### 3. What should happen before installing a random driver?",
+        "anchor": "3-what-should-happen-before-installing-a-random-driver"
+      },
+      {
+        "heading": "### 4. What should a support ticket capture?",
+        "anchor": "4-what-should-a-support-ticket-capture"
+      },
+      {
+        "heading": "### 5. What assigns many network devices their IP configuration?",
+        "anchor": "5-what-assigns-many-network-devices-their-ip-configuration"
+      },
+      {
+        "heading": "### 6. What does DNS generally resolve?",
+        "anchor": "6-what-does-dns-generally-resolve"
+      },
+      {
+        "heading": "### 7. A site fails by name but IP connectivity works. What should be checked?",
+        "anchor": "7-a-site-fails-by-name-but-ip-connectivity-works-what-should-be-checked"
+      },
+      {
+        "heading": "### 8. Why avoid deleting system files to free space?",
+        "anchor": "8-why-avoid-deleting-system-files-to-free-space"
+      },
+      {
+        "heading": "### 9. Which is a good priority input?",
+        "anchor": "9-which-is-a-good-priority-input"
+      },
+      {
+        "heading": "### 10. Why verify a fix with the user?",
+        "anchor": "10-why-verify-a-fix-with-the-user"
+      },
+      {
+        "heading": "### 11. What is safer for patching?",
+        "anchor": "11-what-is-safer-for-patching"
+      },
+      {
+        "heading": "### 12. What should escalation include?",
+        "anchor": "12-what-should-escalation-include"
+      },
+      {
+        "heading": "## Review your learning",
+        "anchor": "review-your-learning"
+      }
+    ],
+    "docs/beginner/it-support/assessment/rubric.mdx": [
+      {
+        "heading": "# Marking guide and assessment governance",
+        "anchor": "marking-guide-and-assessment-governance"
+      },
+      {
+        "heading": "## Suggested reviewer record",
+        "anchor": "suggested-reviewer-record"
+      }
+    ],
+    "docs/beginner/it-support/course-guide.mdx": [
+      {
+        "heading": "# Course guide",
+        "anchor": "course-guide"
+      },
+      {
+        "heading": "## Prerequisites",
+        "anchor": "prerequisites"
+      },
+      {
+        "heading": "## Recommended route",
+        "anchor": "recommended-route"
+      },
+      {
+        "heading": "## Assessment thresholds",
+        "anchor": "assessment-thresholds"
+      },
+      {
+        "heading": "## Accessible study options",
+        "anchor": "accessible-study-options"
+      },
+      {
+        "heading": "## What to save as evidence",
+        "anchor": "what-to-save-as-evidence"
+      }
+    ],
+    "docs/beginner/it-support/index.mdx": [
+      {
+        "heading": "# IT Support & Computer Troubleshooting Fundamentals",
+        "anchor": "it-support--computer-troubleshooting-fundamentals"
+      },
+      {
+        "heading": "## Outcomes",
+        "anchor": "outcomes"
+      },
+      {
+        "heading": "## Begin your learning journey",
+        "anchor": "begin-your-learning-journey"
+      },
+      {
+        "heading": "## Important: access and achievement",
+        "anchor": "important-access-and-achievement"
+      }
+    ],
+    "docs/beginner/microsoft-productivity/assessment/capstone.mdx": [
+      {
+        "heading": "# Final capstone: Digital office productivity pack",
+        "anchor": "final-capstone-digital-office-productivity-pack"
+      },
+      {
+        "heading": "## Brief",
+        "anchor": "brief"
+      },
+      {
+        "heading": "## Deliverables",
+        "anchor": "deliverables"
+      },
+      {
+        "heading": "## Rubric",
+        "anchor": "rubric"
+      }
+    ],
+    "docs/beginner/microsoft-productivity/assessment/knowledge-check.mdx": [
+      {
+        "heading": "# Knowledge assessment",
+        "anchor": "knowledge-assessment"
+      },
+      {
+        "heading": "## Printable question version",
+        "anchor": "printable-question-version"
+      },
+      {
+        "heading": "### 1. What is OneDrive typically for?",
+        "anchor": "1-what-is-onedrive-typically-for"
+      },
+      {
+        "heading": "### 2. How should headings be formatted for accessible Word documents?",
+        "anchor": "2-how-should-headings-be-formatted-for-accessible-word-documents"
+      },
+      {
+        "heading": "### 3. What does a formula usually begin with in Excel?",
+        "anchor": "3-what-does-a-formula-usually-begin-with-in-excel"
+      },
+      {
+        "heading": "### 4. What is an absolute Excel cell reference?",
+        "anchor": "4-what-is-an-absolute-excel-cell-reference"
+      },
+      {
+        "heading": "### 5. What does SUM(A1:A3) calculate?",
+        "anchor": "5-what-does-suma1a3-calculate"
+      },
+      {
+        "heading": "### 6. What may happen if you sort only one column in a table?",
+        "anchor": "6-what-may-happen-if-you-sort-only-one-column-in-a-table"
+      },
+      {
+        "heading": "### 7. What is a PivotTable used for?",
+        "anchor": "7-what-is-a-pivottable-used-for"
+      },
+      {
+        "heading": "### 8. Why should a chart include labels and units?",
+        "anchor": "8-why-should-a-chart-include-labels-and-units"
+      },
+      {
+        "heading": "### 9. What does Cc commonly mean in an email?",
+        "anchor": "9-what-does-cc-commonly-mean-in-an-email"
+      },
+      {
+        "heading": "### 10. Which sharing option generally limits recipients?",
+        "anchor": "10-which-sharing-option-generally-limits-recipients"
+      },
+      {
+        "heading": "### 11. What is a good report KPI?",
+        "anchor": "11-what-is-a-good-report-kpi"
+      },
+      {
+        "heading": "### 12. What should precede sending an external financial report?",
+        "anchor": "12-what-should-precede-sending-an-external-financial-report"
+      }
+    ],
+    "docs/beginner/microsoft-productivity/assessment/rubric.mdx": [
+      {
+        "heading": "# Competency rubric",
+        "anchor": "competency-rubric"
+      }
+    ],
+    "docs/beginner/microsoft-productivity/course-guide.mdx": [
+      {
+        "heading": "# Getting started",
+        "anchor": "getting-started"
+      },
+      {
+        "heading": "## Study and evidence sequence",
+        "anchor": "study-and-evidence-sequence"
+      },
+      {
+        "heading": "## Spreadsheet quality checklist",
+        "anchor": "spreadsheet-quality-checklist"
+      },
+      {
+        "heading": "## Accessibility, assessment and support",
+        "anchor": "accessibility-assessment-and-support"
+      }
+    ],
+    "docs/beginner/microsoft-productivity/index.mdx": [
+      {
+        "heading": "# Microsoft 365 & Excel Productivity Essentials",
+        "anchor": "microsoft-365--excel-productivity-essentials"
+      },
+      {
+        "heading": "## Course outcomes",
+        "anchor": "course-outcomes"
+      },
+      {
+        "heading": "## Your learning journey",
+        "anchor": "your-learning-journey"
+      }
+    ],
+    "docs/beginner/productivity/assessment/capstone.mdx": [
+      {
+        "heading": "# Final capstone: office productivity and reporting portfolio",
+        "anchor": "final-capstone-office-productivity-and-reporting-portfolio"
+      },
+      {
+        "heading": "## Business scenario",
+        "anchor": "business-scenario"
+      },
+      {
+        "heading": "## Required outputs",
+        "anchor": "required-outputs"
+      },
+      {
+        "heading": "## Competency rubric",
+        "anchor": "competency-rubric"
+      }
+    ],
+    "docs/beginner/productivity/assessment/knowledge-check.mdx": [
+      {
+        "heading": "# Knowledge assessment",
+        "anchor": "knowledge-assessment"
+      },
+      {
+        "heading": "### 1. Which Microsoft 365 service primarily provides spreadsheets?",
+        "anchor": "1-which-microsoft-365-service-primarily-provides-spreadsheets"
+      },
+      {
+        "heading": "### 2. What is the purpose of MFA?",
+        "anchor": "2-what-is-the-purpose-of-mfa"
+      },
+      {
+        "heading": "### 3. A row contains quantity in C2 and unit price in D2. Which formula multiplies them?",
+        "anchor": "3-a-row-contains-quantity-in-c2-and-unit-price-in-d2-which-formula-multiplies-them"
+      },
+      {
+        "heading": "### 4. What does $B$1 do in a formula copied down a sheet?",
+        "anchor": "4-what-does-b1-do-in-a-formula-copied-down-a-sheet"
+      },
+      {
+        "heading": "### 5. Which function adds cells A2 through A6?",
+        "anchor": "5-which-function-adds-cells-a2-through-a6"
+      },
+      {
+        "heading": "### 6. What is a safe way to sort a sales list?",
+        "anchor": "6-what-is-a-safe-way-to-sort-a-sales-list"
+      },
+      {
+        "heading": "### 7. What should an external report email contain?",
+        "anchor": "7-what-should-an-external-report-email-contain"
+      },
+      {
+        "heading": "### 8. Which sharing approach generally offers narrower access?",
+        "anchor": "8-which-sharing-approach-generally-offers-narrower-access"
+      },
+      {
+        "heading": "### 9. Which chart commonly compares categories?",
+        "anchor": "9-which-chart-commonly-compares-categories"
+      },
+      {
+        "heading": "### 10. What should you do when a workbook contains a duplicate transaction?",
+        "anchor": "10-what-should-you-do-when-a-workbook-contains-a-duplicate-transaction"
+      },
+      {
+        "heading": "### 11. Why are heading styles preferable to bold-only headings?",
+        "anchor": "11-why-are-heading-styles-preferable-to-bold-only-headings"
+      },
+      {
+        "heading": "### 12. How should an automated report be approved?",
+        "anchor": "12-how-should-an-automated-report-be-approved"
+      },
+      {
+        "heading": "## Review your performance",
+        "anchor": "review-your-performance"
+      }
+    ],
+    "docs/beginner/productivity/assessment/rubric.mdx": [
+      {
+        "heading": "# Assessment and moderation guide",
+        "anchor": "assessment-and-moderation-guide"
+      }
+    ],
+    "docs/beginner/productivity/course-guide.mdx": [
+      {
+        "heading": "# Course guide",
+        "anchor": "course-guide"
+      },
+      {
+        "heading": "## Before starting",
+        "anchor": "before-starting"
+      },
+      {
+        "heading": "## Learning workflow",
+        "anchor": "learning-workflow"
+      },
+      {
+        "heading": "## Acceptable evidence",
+        "anchor": "acceptable-evidence"
+      },
+      {
+        "heading": "## Accessibility and help",
+        "anchor": "accessibility-and-help"
+      }
+    ],
+    "docs/beginner/productivity/index.mdx": [
+      {
+        "heading": "# Microsoft 365 & Excel Productivity Essentials",
+        "anchor": "microsoft-365--excel-productivity-essentials"
+      },
+      {
+        "heading": "## Six learning outcomes",
+        "anchor": "six-learning-outcomes"
+      },
+      {
+        "heading": "## How to learn",
+        "anchor": "how-to-learn"
+      },
+      {
+        "heading": "## Availability and pricing",
+        "anchor": "availability-and-pricing"
+      }
+    ]
+  }
+}

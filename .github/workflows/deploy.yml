@@ -23,9 +23,10 @@ jobs:
       - run: npm ci
       - run: npm run validate:pilot
       - run: npm run validate:beginner
+      - run: npm run test:assessment-progress
       - run: npm run typecheck
       - run: npm run build
-      - name: Verify static and hydrated learning studio controls
+      - name: Verify learning studio and independent assessment progress
         shell: bash
         run: |
           set -euo pipefail
@@ -56,6 +57,7 @@ jobs:
           done
           curl --fail --silent http://127.0.0.1:4178/digital-platform-courses/beginner/it-support/labs/lab-01/ >/dev/null
           SKW_BROWSER_QA_ROOT="$qa" node scripts/test-studio-hydration.mjs
+          SKW_BROWSER_QA_ROOT="$qa" node scripts/test-beginner-assessment-browser.mjs
       - name: Install and verify Academy black transparent favicons
         uses: skunkworks-academy/www/.github/actions/search-favicons@67c4ab0d8f7c5dca50d54b8dad24174b0e41a39a
         with:

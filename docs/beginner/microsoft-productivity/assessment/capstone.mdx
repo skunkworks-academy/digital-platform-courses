@@ -1,34 +1,190 @@
 ---
-title: "Capstone — office productivity project"
-description: "Integrated Excel, Teams and document assessment."
+title: "Independent activities — Microsoft 365 and Excel productivity"
+description: "Five standalone productivity activities with separate inputs, evidence and assessment decisions."
 ---
 
-# Final capstone: Digital office productivity pack
+# Independent activities: Microsoft 365 and Excel productivity
 
-## Brief
+<span id="final-capstone-digital-office-productivity-pack" />
+<span id="brief" />
 
-A fictional 15-person training firm wants an accurate monthly training summary for directors, collaborative project notes for staff and a controlled document shared with a subcontractor. Create a coherent office productivity portfolio without any real learner information.
+Work on these five activities in any order and submit each separately. Every activity provides its own fictional brief and data. None depends on a previous lab, another activity's workbook or a common project. Use an approved application, a compatible alternative or a labelled paper/text simulation; a paid Microsoft 365 subscription is not required for the written alternative.
 
-## Deliverables
+<span id="deliverables" />
 
-1. Design a simple file/folder and sharing policy for staff, managers and the external subcontractor.
-2. Produce a one-page Word-style management report with semantic headings, risks and next actions.
-3. Build an Excel worksheet with twelve synthetic transactions, computed totals and at least one IF or COUNTIF formula.
-4. Demonstrate relative versus absolute references, a detected duplicate and a missing-value test.
-5. Build a correctly labelled chart and explain the metric's data source, period and interpretation.
-6. Prepare accessible Teams meeting minutes, action-owner table and a concise Outlook invitation.
-7. Supply at least three positive and three negative quality/security test cases with evidence.
-8. Draft a final review-and-publication checklist, naming who validates calculations and approves external sharing.
+Label each response with its activity ID and distinguish observed, calculated and proposed results. Keep editable formulas or a written formula trace. Use only the supplied fictional information; do not invite real people, send messages, create public links or change tenant permissions for an assessment.
 
-## Rubric
+## Activity 1 — Define information ownership and access
 
-| Competency | Points | Full-credit evidence |
-|---|---:|---|
-| Requirements and information ownership | 15 | Clear audience, file location, access and deadlines |
-| Spreadsheet/formula quality | 25 | Correct formulas, references, errors and data validation |
-| Document and collaboration design | 25 | Accessible content, controlled sharing and meeting actions |
-| Validation and negative tests | 20 | Six objectively demonstrated tests |
-| Reproducibility and professional communication | 15 | Clear instructions and reflection |
-| **Total** | **100** | **70 or more and no critical safety failures** |
+**Activity ID:** `SKW-BEG-M365-101-A01`
 
-**Mandatory:** no real personal/customer financial records; no public sharing of confidential documents; no financial totals reported without checking source values. Instructor/assessor moderation is required before verified Academy completion.
+**Available marks:** 15
+
+**Minimum to pass:** 11
+
+**Outcomes assessed:** Module 1 — distinguish personal and team storage, accountable ownership and permitted access.
+
+**Independent input:** A fictional training firm has three files: a staff timetable owned by the operations manager, personal draft notes owned by their author, and a synthetic finance summary owned by the finance manager. The supplied policy permits staff to edit the working timetable, permits only the finance team to read the finance summary, and permits external reviewer R-04 to read one separately approved timetable copy for seven days. R-04 must not edit the working timetable or browse the finance folder. The author alone uses the personal notes.
+
+**Your task:** Create a matrix of file, owner, appropriate personal/team-controlled location, permitted reader/editor and approval responsibility. Explain which Microsoft account context is appropriate and how the intended sharing scope would be checked before a link is issued. Design a passing access test for R-04's approved copy and a denied-access test for the finance summary. State the review/revocation point.
+
+**Evidence to submit:** One ownership/access matrix and the two written access tests. Mark the tests as planned simulations; do not represent a proposed permission as a verified tenant configuration.
+
+**Critical checks:** Do not propose an unrestricted public link for internal information, give the reviewer unrelated folder access or change a live sharing setting. Keep the finance restriction and named owner explicit.
+
+| Criterion | Marks |
+|---|---:|
+| Correct ownership, audience and account context | 4 |
+| Suitable personal/team locations and least-privilege permissions | 4 |
+| Clear permitted/denied access tests | 4 |
+| Approval, expiry/revocation and truthful configuration status | 3 |
+
+## Activity 2 — Build and verify formulas
+
+**Activity ID:** `SKW-BEG-M365-101-A02`
+
+**Available marks:** 25
+
+**Minimum to pass:** 18
+
+**Outcomes assessed:** Module 3 — use correct data types, copied formulas, relative/absolute references and an independent arithmetic check.
+
+**Independent input:** Enter this synthetic table in cells A1:C13. Unit prices are fictional ZAR amounts. Put a **10% practice contingency rate** in H1; it is not a tax or commercial pricing instruction.
+
+| Transaction ID | Quantity | Unit price |
+|---|---:|---:|
+| T01 | 2 | 50 |
+| T02 | 4 | 25 |
+| T03 | 3 | 100 |
+| T04 | 1 | 80 |
+| T05 | 5 | 20 |
+| T06 | 2 | 75 |
+| T07 | 6 | 10 |
+| T08 | 1 | 120 |
+| T09 | 3 | 40 |
+| T10 | 4 | 30 |
+| T11 | 2 | 90 |
+| T12 | 5 | 15 |
+
+**Your task:** Calculate quantity × unit price in column D and each line including the contingency in column E. Demonstrate a copied relative reference and a fixed reference to H1. Use `SUM` for the totals and `IF` or `COUNTIF` for a clearly described check. Reconcile at least three lines and the total using independent arithmetic. In a separate test copy, introduce one blank quantity and one duplicate transaction ID, show how each is detected and record why an unreviewed result must not be published. Do not alter the original supplied table.
+
+**Evidence to submit:** The editable worksheet or a text table listing cell addresses, formulas, calculated values and copy behaviour; three manual checks; and a normal/blank/duplicate test log. Explain how a copied `$H$1` reference differs from a copied relative reference. The clean base total is **ZAR 1,505** and the total with the supplied contingency is **ZAR 1,655.50**; these check values do not replace formula evidence.
+
+**Critical checks:** Do not overwrite formulas with unsupported totals, treat missing input as an approved zero, silently count a duplicate as a new transaction or present fictional values as real financial records.
+
+| Criterion | Marks |
+|---|---:|
+| Correctly typed source table and reproducible line calculations | 6 |
+| Relative/absolute references with accurate copy behaviour | 6 |
+| Correct totals, required function and independent reconciliation | 5 |
+| Blank and duplicate tests with documented handling | 4 |
+| Clear formula trace, limitations and source integrity | 4 |
+
+## Activity 3 — Prepare accessible communication and controlled collaboration
+
+**Activity ID:** `SKW-BEG-M365-101-A03`
+
+**Available marks:** 25
+
+**Minimum to pass:** 18
+
+**Outcomes assessed:** Modules 2 and 5 — produce accessible documents and meeting communication with explicit collaboration boundaries.
+
+**Independent input:** A fictional internal workshop is approved for **9 April 2027, 14:00–15:00 SAST (UTC+02:00), Workshop Room B**. Its purpose is to practise safe document sharing. Nine of twelve invited staff have confirmed. The operations manager approves the final staff notice. The meeting notes say: “Use the approved staff notice; materials owner P-02 will review the checklist by 3 April; a remote attendance option has not been confirmed.” External reviewer R-08 may comment on one approved checklist draft until 5 April, but may not see the internal attendance list or alter the final notice.
+
+**Your task:** Prepare an accessible one-page status update, meeting minutes with an action-owner table and a concise invitation draft. Use semantic headings and descriptive action text; mark the remote option as unconfirmed. Supply a sharing matrix for the internal notice, checklist draft and attendance list. Describe how an authorised comment would be accepted and how an unrelated-file request would be denied. State how access would be reviewed/revoked after the review period.
+
+**Evidence to submit:** The update, minutes and invitation in editable form or structured text, plus the sharing/test matrix. Include a send-check for recipients, time zone, attachments/links, unresolved details and approval. Keep every message unsent and every permission change simulated.
+
+**Critical checks:** Do not invent an attendance option, expose the attendance list to the reviewer, allow uncontrolled final-document editing or send an invitation without approval. Treat anonymous-link access as different from access for a named reviewer.
+
+| Criterion | Marks |
+|---|---:|
+| Accurate supplied facts, unknowns and action ownership | 6 |
+| Accessible document structure and meaningful action text | 6 |
+| Clear invitation/minutes with timing and recipient checks | 5 |
+| Controlled collaboration and permitted/denied test cases | 4 |
+| Approval, revocation and truthful draft status | 4 |
+
+## Activity 4 — Reconcile a table before reporting
+
+**Activity ID:** `SKW-BEG-M365-101-A04`
+
+**Available marks:** 20
+
+**Minimum to pass:** 14
+
+**Outcomes assessed:** Module 4 — detect duplicate/missing inputs, preserve row associations and create a transparent summary and chart.
+
+**Independent input:** The following synthetic expense extract uses ZAR. The supplied source policy interprets slash-formatted dates as **day/month/year**. The data owner has approved classifying E04 as Supplies. No amount has been approved for E05. Preserve the raw extract; exclude a confirmed duplicate and quarantine the unresolved missing amount when preparing a report.
+
+| ID | Date | Category | Amount |
+|---|---|---|---:|
+| E01 | 2027-03-01 | Travel | 120 |
+| E02 | 01/03/2027 | Supplies | 80 |
+| E03 | 2027-03-02 | Training | 200 |
+| E03 | 2027-03-02 | Training | 200 |
+| E04 | 2027-03-03 | — | 50 |
+| E05 | 2027-03-04 | Travel | — |
+| E06 | 2027-03-04 | Training | 150 |
+| E07 | 2027-03-05 | Supplies | 75 |
+| E08 | 2027-03-05 | Travel | 100 |
+| E09 | 2027-03-06 | Training | 125 |
+
+**Your task:** Build a cleaned report table and a correction/quarantine log using only the supplied authority. Standardise the dates, keep each row's fields together when sorting and show both the all-category total and a Travel-only filtered total. Produce a labelled category chart or a clearly specified accessible chart mock-up, with the underlying summary table. Test a confirmed duplicate, unresolved missing amount and attempted single-column sort; explain why each can invalidate an attractive report.
+
+**Evidence to submit:** The preserved source, cleaned table, correction log, summary/chart and test results. Reconcile the **eight accepted records totalling ZAR 900**: Travel 220, Supplies 205 and Training 475. The unresolved E05 amount is not zero and is not included in those verified totals. State the period, units and exclusions beside the chart.
+
+**Critical checks:** Do not fabricate E05's amount, silently delete the raw exception, double-count E03 or detach an amount from its transaction when sorting. Do not imply that the accepted subtotal includes the unresolved record.
+
+| Criterion | Marks |
+|---|---:|
+| Identification and authorised treatment of all source exceptions | 6 |
+| Preserved source, coherent rows and traceable correction/quarantine log | 5 |
+| Correct reconciled totals and distinction between filtered/all-row totals | 4 |
+| Meaningful duplicate, blank and sort-failure tests | 3 |
+| Accessible chart/summary with units, period and exclusions | 2 |
+
+## Activity 5 — Review a metric and its release decision
+
+**Activity ID:** `SKW-BEG-M365-101-A05`
+
+**Available marks:** 15
+
+**Minimum to pass:** 11
+
+**Outcomes assessed:** Module 6 — define a reproducible metric, handle exceptions and retain human review before publication.
+
+**Independent input:** A fictional reporting week has these counts. For this exercise, each row is a same-day enquiry cohort: its enrolments come only from enquiries in that same row. The metric owner defines conversion as **total enrolments ÷ total enquiries for the same period**. A day with zero enquiries has no defined daily conversion rate. Real reporting may use a different cohort or timing rule; agree that definition before interpreting counts. The manager must approve a report before external release.
+
+| Day | Enquiries | Enrolments |
+|---|---:|---:|
+| Day 1 | 20 | 5 |
+| Day 2 | 0 | 0 |
+| Day 3 | 10 | 4 |
+| Day 4 | 15 | 3 |
+| Day 5 | 5 | 1 |
+
+A draft incorrectly claims “30% conversion proves our new campaign caused improved sales.” A separate failed-input test changes Day 2 to zero enquiries and one enrolment; no owner has explained that inconsistent record.
+
+**Your task:** Calculate the defined weekly conversion, show the denominator and describe Day 2's ordinary handling. Correct the draft in no more than 150 words, separating observed counts from unsupported cause-and-effect claims. Write a release checklist covering source version, duplicate/missing-value checks, formula review, exception escalation, manager approval and a recorded release decision. Explain how the failed-input test changes that decision.
+
+**Evidence to submit:** A metric calculation and formula trace, the corrected draft and a release/exception checklist. The valid input totals are **50 enquiries and 13 enrolments**, giving **26% weekly conversion**. Show why averaging daily percentages is not the defined calculation. Mark the corrected message as a draft awaiting approval; a failed input remains on hold until resolved.
+
+**Critical checks:** Do not divide by zero, invent a correction for the inconsistent record, claim causal proof from these counts or publish/send a report without its required review.
+
+| Criterion | Marks |
+|---|---:|
+| Correct metric definition, arithmetic and denominator | 4 |
+| Zero-denominator and inconsistent-input handling | 4 |
+| Accurate, accessible interpretation without unsupported causality | 3 |
+| Reproducible source/formula checks and review record | 2 |
+| Explicit approval gate, hold condition and draft status | 2 |
+
+<span id="rubric" />
+
+## Separate assessment decisions
+
+Each activity requires at least 70% of its own available marks plus every applicable critical check. With whole marks, the individual minimums are **11/15, 18/25, 18/25, 14/20 and 11/15**. Do not pool marks or use one successful activity to offset another that has not passed. No combined project, common workbook or final portfolio is required.
+
+Use the [assessment marking guide](./rubric.mdx) to record the five decisions separately. An authorised reviewer provides criterion-specific feedback and may permit up to two guided resubmissions of an affected activity with equivalent fresh data. Completed activities need not be repeated. Knowledge-check results and browser progress remain formative; verified Academy completion requires authenticated records and competent human moderation.

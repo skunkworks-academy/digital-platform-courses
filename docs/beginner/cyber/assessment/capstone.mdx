@@ -1,33 +1,162 @@
 ---
-title: "Capstone: small-business security uplift"
-description: "Practical security assessment and communication project."
+title: "Independent practical assessments — Cybersecurity Essentials & Online Safety"
+description: "Five standalone security activities using fictional evidence and separate assessment decisions."
 ---
 
-# Capstone: Protect a small business
+<span id="capstone-protect-a-small-business" />
 
-## Scenario
+# Independent practical assessments: everyday cybersecurity
 
-A fictional 12-person service company uses Microsoft 365, a shared guest Wi-Fi network, supplier invoices and one shared front-desk device. A suspicious supplier-change email and multiple unexpected login prompts were reported. Prepare an **entry-level security improvement pack**; do not interact with real attackers.
+Each activity below supplies its own fictional case. Complete them in any order and submit each response separately; no earlier lab or assessment output is needed. All work is written or simulated. Do not send phishing messages, execute malware, scan a network or change a real account or device for these assessments.
 
-## Deliverables
+<span id="scenario" />
 
-1. Asset and risk register: five assets, three threats, relevant impact and owners.
-2. Account and device baseline: MFA recommendations, individual access, update and recovery controls.
-3. Phishing-response decision tree, including independently verifying payment changes.
-4. Guest Wi-Fi and remote-work trust boundary diagram with legend.
-5. A safe incident-response record covering first report, evidence preservation, containment authority, recovery and improvement.
-6. Three positive and three negative tests using synthetic scenarios only.
-7. A one-page staff awareness bulletin and an executive summary prioritising three cost-effective controls.
+## Assessment decisions
 
-## Scoring rubric
+The five activities carry **15, 25, 25, 20 and 15** marks. Each requires at least 70% of its own marks and every critical check. Whole-mark minima are **11/15, 18/25, 18/25, 14/20 and 11/15**. One activity cannot compensate for another, and no final combined security project or portfolio is required. The separate knowledge threshold remains **10/12**.
 
-| Dimension | Maximum | Evidence for full credit |
-|---|---:|---|
-| Risk framing and prioritisation | 15 | Clear asset, threat, impact, probability and ownership |
-| Controls and secure design | 25 | Appropriate MFA, device, backup, data and network safeguards |
-| Incident response and communication | 25 | Safe escalation and evidence-preserving decisions |
-| Positive/negative scenario tests | 20 | Six test records including denied or failed cases |
-| Documentation and reflection | 15 | Accessible artefacts, improvement priorities and residual risks |
-| **Total** | **100** | **70 minimum, with all critical checks passed** |
+<span id="deliverables" />
+<span id="scoring-rubric" />
 
-**Critical:** no live phishing tests, no malware execution, no third-party scanning, no exposed secrets, and no unsanctioned access. Failing a critical rule requires remediation regardless of score. A human assessor must verify evidence for official Academy completion.
+## Activity 1 — Prioritise a small risk register
+
+**Activity ID:** `SKW-BEG-CYB-101-A01`
+
+**Available marks:** 15
+
+**Minimum to pass:** 11
+
+**Outcomes assessed:** 1 — assets, threats, weaknesses, impact and ownership.
+
+**Independent input:** A fictional café has five assets: a booking mailbox, a shared front-desk laptop, a payment-provider account, a stock spreadsheet and a backup drive. The manager owns booking and payment decisions; the shift lead owns the laptop and stock sheet; the designated support provider maintains approved backups. Staff share the mailbox password, the laptop has pending updates, and the backup drive is always connected. Three reported events are a payment-change email, repeated unsolicited sign-in prompts and accidental deletion of a stock file. There is no proof that any attacker has accessed a system.
+
+**Your task:** Map all five assets to owners. Describe at least three distinct risk scenarios, separating asset, threat, weakness and impact. Assign low/medium/high likelihood and impact with a reason based on the supplied facts, then prioritise three proportionate controls. State what remains unknown.
+
+**Evidence to submit:** Asset/owner table and a three-row risk register with prioritised controls and uncertainty. Do not use a real organisation's records.
+
+**Critical checks:** Do not assert a confirmed breach from the reported symptoms; do not include passwords or attempt to investigate a real account.
+
+| Criterion | Marks |
+|---|---:|
+| Maps all five assets to appropriate supplied owners | 3 |
+| Separates threat, weakness and impact in three distinct risk scenarios | 3 |
+| Justifies likelihood and impact ratings from available evidence | 3 |
+| Prioritises three proportionate controls with accountable owners | 3 |
+| Records uncertainty and avoids unsupported compromise claims | 3 |
+
+## Activity 2 — Design account, device and network controls
+
+**Activity ID:** `SKW-BEG-CYB-101-A02`
+
+**Available marks:** 25
+
+**Minimum to pass:** 18
+
+**Outcomes assessed:** 3, 4 and 5 — authentication, device protection, backup and connectivity.
+
+**Independent input:** A fictional four-person office shares a front-desk account on one laptop. Temporary visitors use the same Wi-Fi network as staff. Device updates have no assigned owner. Backups are copied to a drive, but no restore check has been recorded. The office manager approves access and maintenance windows; an authorised support provider performs approved technical work. Staff need individual accountability, visitors need internet access only, and a leaver must lose access without preventing the remaining staff from working.
+
+**Your task:** Recommend individual identities, an appropriate MFA/passkey option where supported, controlled recovery, and a leaver-access process. Define an update and backup/restore-check plan. Draw or describe a staff/guest network boundary, including how administrative access is restricted. Specify one allowed and one denied scenario for checking the proposed boundaries.
+
+**Evidence to submit:** An account/device/backup control table, a network diagram with a text alternative, and two proposed validation cases. State who approves and who performs each technical action. No live configuration is required.
+
+**Critical checks:** Do not publish recovery codes, share passwords, disable protective controls or change live settings without authorisation. Do not claim a backup is recoverable before a restore check produces evidence.
+
+| Criterion | Marks |
+|---|---:|
+| Replaces shared identity with individual accountability and a suitable authentication/recovery plan | 5 |
+| Defines approved joiner/leaver and access-review responsibilities | 5 |
+| Assigns update ownership and a safe, evidence-based backup/restore-check procedure | 5 |
+| Separates guest internet access from staff assets and restricted administration | 5 |
+| Provides an accessible diagram and meaningful allowed/denied validation cases | 5 |
+
+## Activity 3 — Record a safe incident response
+
+**Activity ID:** `SKW-BEG-CYB-101-A03`
+
+**Available marks:** 25
+
+**Minimum to pass:** 18
+
+**Outcomes assessed:** 2 and 6 — suspicious requests, privacy, escalation and recovery.
+
+**Independent input:** These are the complete fictional observations: at 09:10 a finance clerk receives an email requesting an urgent supplier bank change; at 09:12 the clerk reports it without clicking or replying; at 09:14 the office manager confirms that payment changes require a callback using the independently held supplier directory; at 09:16 the clerk reports repeated sign-in prompts they did not initiate and says they denied them. No payment, account access or data loss has been confirmed. The manager may pause payment processing. The designated security/support responder may approve account containment and evidence collection. Only an authorised recovery owner may restore normal service after validation.
+
+**Your task:** Produce a timeline separating observations from hypotheses. State immediate safe actions, how to verify the supplier request, what minimal evidence to preserve and who approves containment. Specify escalation, recovery-acceptance checks and one improvement action. Make no legal notification deadline or confirmed-compromise claim from this incomplete brief.
+
+**Evidence to submit:** Incident record containing time, reported fact, action, decision owner, evidence reference, unresolved question and recovery criteria. Use synthetic evidence labels such as E1 rather than attaching live email or account data.
+
+**Critical checks:** Do not approve unexpected login prompts, use contact details supplied only in the suspicious email, alter supplier banking data, delete evidence or take unauthorised containment actions.
+
+| Criterion | Marks |
+|---|---:|
+| Reconstructs the four observations accurately and separates unconfirmed hypotheses | 5 |
+| Uses an independent supplier contact route and pauses risky payment action appropriately | 5 |
+| Preserves minimal relevant evidence without opening attachments or exposing sensitive data | 5 |
+| Assigns reporting, containment and recovery decisions to the authorised roles | 5 |
+| Defines observable recovery checks, unresolved questions and a proportionate improvement | 5 |
+
+## Activity 4 — Mark six security decision tests
+
+**Activity ID:** `SKW-BEG-CYB-101-A04`
+
+**Available marks:** 20
+
+**Minimum to pass:** 14
+
+**Outcomes assessed:** 2, 3, 4, 5 and 6 — safe decisions and evidence-based validation.
+
+**Independent input:** A fictional office requires independent verification of supplier changes, denial/reporting of unexpected MFA prompts, approved maintenance windows, restricted guest access and evidence-preserving incident handling. The following are supplied tabletop observations, not tests on a live system.
+
+| Case | Situation | Supplied simulated observation |
+|---|---|---|
+| P1 | A supplier change is verified using the approved directory and authorised workflow | The manager records approval before a change is processed |
+| P2 | The support provider tests a backup in an approved isolated location | A synthetic reference file is recovered and its contents match |
+| P3 | A guest requests an approved public web page through the guest network | Internet access succeeds while staff-file access remains outside the guest permission scope |
+| N1 | An employee receives repeated MFA prompts they did not initiate | The employee approves one to stop the notifications |
+| N2 | A document requests installation of an unapproved browser extension | The employee declines and reports the request |
+| N3 | A responder is asked to delete the original suspicious email before recording relevant details | The responder deletes the only copy |
+
+**Your task:** Record expected safe behaviour, supplied observation and pass/fail reasoning for each case. Identify the two failed decisions, propose a correction and describe an observable retest result. Explain why denying a request can be a successful test and why simulation results do not prove a real office is secure.
+
+**Evidence to submit:** Six case records with expected result, observation, decision and correction/retest where needed, plus a short statement of test limitations.
+
+**Critical checks:** Do not reproduce the unsafe actions on a real system, execute a suspicious extension, approve unsolicited prompts, delete real evidence or perform third-party scanning.
+
+| Criterion | Marks |
+|---|---:|
+| Specifies safe expected behaviour for all six supplied situations | 4 |
+| Correctly passes P1, P2 and P3 with evidence-based reasons | 4 |
+| Correctly fails N1 and N3 and passes the safe refusal in N2 | 4 |
+| Corrections and retests address unsolicited approval and evidence destruction | 4 |
+| Distinguishes safe denial from failure and simulated results from production assurance | 4 |
+
+## Activity 5 — Communicate priorities and residual risks
+
+**Activity ID:** `SKW-BEG-CYB-101-A05`
+
+**Available marks:** 15
+
+**Minimum to pass:** 11
+
+**Outcomes assessed:** 1 and 6 — clear communication, ownership and continuous improvement.
+
+**Independent input:** A fictional eight-person training office has approved three proposed improvements: individual accounts with MFA where supported, a documented supplier-change callback process and an isolated backup-restore exercise. The office manager owns the account/process changes, the finance lead owns supplier verification and the authorised support provider owns the restore exercise. The supplied status is: individual-account rollout planned; callback procedure drafted but not briefed to staff; restore exercise not yet scheduled. No incident or successful recovery test is confirmed. The manager will review progress in 30 days and needs a short staff bulletin and a concise status recommendation.
+
+**Your task:** Write a plain-language staff bulletin explaining the three behaviours and how to report concerns to the office manager. Write a separate status recommendation with owner, next action, evidence required and residual risk for each improvement. Identify two observable measures for the 30-day review and explain one limitation of the current evidence.
+
+**Evidence to submit:** A bulletin with descriptive headings and clear action text, plus a three-row improvement/status table and two review measures. This activity does not require any earlier risk register or incident record.
+
+**Critical checks:** Do not claim the planned controls are already effective, request passwords/recovery codes in a report, or describe this coursework as a security certification or formal assurance of the office.
+
+| Criterion | Marks |
+|---|---:|
+| Bulletin communicates all three approved behaviours in accessible plain language | 3 |
+| Gives a clear, safe reporting action without asking for secrets | 3 |
+| Accurately distinguishes planned, drafted and unscheduled work and assigns the supplied owners | 3 |
+| Records a relevant next action, evidence requirement and residual risk for each control | 3 |
+| Defines two observable review measures and a defensible evidence limitation | 3 |
+
+## Feedback and separate retries
+
+A competent human reviewer applies the [rubric](./rubric.mdx) to each activity and all critical checks. Provide targeted feedback and up to two guided equivalent retries for the individual activity that needs improvement. Do not require accepted responses to be combined into a final project. Keep evidence minimal, fictional or redacted and private. Local diagnostics, quizzes and progress indicators do not create an official Academy completion record.

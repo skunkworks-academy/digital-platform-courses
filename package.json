@@ -10,7 +10,8 @@
     "clear": "docusaurus clear",
     "typecheck": "tsc --noEmit",
     "validate:pilot": "node scripts/validate-maria-pilot.mjs",
-    "validate:beginner": "node scripts/validate-beginner-courses.mjs"
+    "validate:beginner": "node scripts/validate-beginner-courses.mjs",
+    "test:assessment-progress": "node --test scripts/test-beginner-assessment-progress.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "^3.10.2",

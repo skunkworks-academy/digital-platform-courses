@@ -1,8 +1,9 @@
 import React,{useEffect,useState} from 'react';
+import {courseProgressSections,normaliseCourseProgress} from '@site/src/data/beginnerAssessmentProgress';
 type Props={course:string};
-const sections=[...Array.from({length:6},(_,i)=>'Module '+(i+1)),...Array.from({length:3},(_,i)=>'Practical lab '+(i+1)),'Knowledge check','Capstone evidence'];
 const key=(course:string)=>'skw-maria-progress-'+course;
 export default function CourseProgress({course}:Props){
+ const sections=courseProgressSections(course);
  const [checked,setChecked]=useState<Record<string,boolean>>({});
  const [ready,setReady]=useState(false);
  const [confirmReset,setConfirmReset]=useState(false);
@@ -10,9 +11,7 @@ export default function CourseProgress({course}:Props){
  useEffect(()=>{
   setChecked({});setReady(false);setConfirmReset(false);setStatus('');
   try{const data=localStorage.getItem(key(course));if(data){const x=JSON.parse(data);
-    if(x&&typeof x==='object'&&!Array.isArray(x)){
-      setChecked(Object.fromEntries(sections.map(s=>[s,x[s]===true])));
-    }
+    setChecked(normaliseCourseProgress(x,course));
   }}catch{setStatus('Browser storage is unavailable; this tracker may reset after refresh.')}
   setReady(true);
  },[course]);
