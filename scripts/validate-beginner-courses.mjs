@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
 import {join} from 'node:path';
+import {validateAssessmentCollection} from './validate-independent-assessments.mjs';
 const root=process.cwd(),has=p=>existsSync(join(root,p)),read=p=>readFileSync(join(root,p),'utf8');
 const tracks=[['ai','SKW-BEG-AI-101'],['cyber','SKW-BEG-CYB-101'],['it-support','SKW-BEG-IT-101'],['microsoft-productivity','SKW-BEG-M365-101'],['cloud','SKW-BEG-CLD-101']];
 const home=read('docs/index.mdx'),sidebar=read('sidebars.ts'),diagnostics=read('src/components/SkillsDiagnostic/index.tsx'),mastery=read('src/data/beginnerQuestionBank.ts');
@@ -48,8 +49,8 @@ assert.ok(quiz.includes('<BeginnerMasteryQuiz course="beginner-'+slug+'" />'),'M
 const completion=read(base+'/assessment/completion.mdx');
 assert.ok(completion.includes('pagination_next: null')&&completion.includes('<CourseCompletion slug="'+slug+'" />'),'Missing end-of-course boundary '+slug);
 assert.equal((quiz.match(/^### \d+\./gm)||[]).length,12,'Not 12 questions '+slug);
-const cap=read(base+'/assessment/capstone.mdx');assert.ok(cap.includes('70')&&cap.includes('20'),'Capstone rubric incomplete '+slug);
 }
+validateAssessmentCollection(root);
 const gallery=read('docs/beginner/index.mdx');
 assert.ok(studio.includes('aria-pressed')&&studio.includes('role="status"'),'Accessible practice interactions missing');
 assert.ok(wrapper.includes('VisualLearningStudio key=')&&wrapper.includes('PageWorkbook key='),'Missing per-page interactive studio and workbook');
@@ -67,4 +68,4 @@ for(const [slug] of tracks){
 }
 const css=read('src/css/custom.css');for(const hex of ['#03033a','#1e6bd0','#f7f9fc'])assert.ok(css.toLowerCase().includes(hex),'Missing brand colour '+hex);
 assert.ok(home.includes('No PayPal or card payment is taken'),'Missing truthful payment disclaimer');
-console.log('Five illustrated 16-page beginner courses validated: 30 modules, 15 practical labs, 5 capstones, 60 quiz questions, five diagnostics, theme and commerce disclaimers.');
+console.log('Five illustrated 16-page beginner courses validated: 30 modules, 15 practical labs, 25 independent assessment activities, 60 quiz questions, five diagnostics, retained routes, theme and commerce disclaimers.');

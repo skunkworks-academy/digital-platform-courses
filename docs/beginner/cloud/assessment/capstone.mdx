@@ -1,31 +1,158 @@
 ---
-title: "Cloud capstone"
-description: "End-to-end small-business cloud architecture assessment."
+title: "Independent practical assessments — Cloud Computing Fundamentals"
+description: "Five separate cloud planning activities with supplied scenarios, marks and safety controls."
 ---
 
-# Capstone: secure, affordable learner portal
+<span id="capstone-secure-affordable-learner-portal" />
 
-A fictional school wishes to publish open course descriptions, accept user authentication and store private grades. Propose a cloud hosting design with a realistic budget and recovery strategy. No actual infrastructure deployment is required.
+# Independent practical assessments: cloud fundamentals
 
-## Required deliverables
+Complete these five activities independently and in any order. Each contains a complete fictional brief, so no previous lab, diagram or assessment response is required. Use paper or a text editor. No cloud subscription, live credentials or actual deployment is needed. Label designs, prices and test observations as **illustrative or simulated**, as appropriate.
 
-1. Business brief stating expected audience, functional requirements, limitations and owner.
-2. An annotated architecture with public browser, web delivery/CDN, identity, API, restricted database and backup boundary.
-3. A shared-responsibility and access-control matrix covering students, instructors and administrators.
-4. A cost estimate using labelled *illustrative* rates, monthly usage quantities, budget alerts and teardown plan.
-5. RPO/RTO targets and a safe restore test for invented student records.
-6. Three positive and three negative test cases including unauthorised data access and unexpected charging.
-7. Management summary and a reflection on trade-offs and future improvement.
+Available marks are **15, 25, 25, 20 and 15**. Each activity needs at least 70% of its own marks and all critical checks. With whole marks, the separate minima are **11/15, 18/25, 18/25, 14/20 and 11/15**. No activity's surplus marks compensate for another activity's failure. There is no combined architecture project or portfolio submission. The separate knowledge requirement remains **10/12**.
 
-## Analytic scoring
+<span id="required-deliverables" />
+<span id="analytic-scoring" />
 
-| Domain | Points | Full credit |
-|---|---:|---|
-| Requirements and outcome | 15 | Clear user needs, constraints, owner |
-| Architecture and security | 25 | Suitable services and deny-by-default access |
-| Reproducible cost/recovery plan | 25 | Traceable assumptions and verified calculations |
-| Positive and negative tests | 20 | Six meaningful scenarios with correct outcomes |
-| Operational governance | 15 | Monitoring, responsibility, teardown, reflection |
-| **Total** | **100** | **70 minimum and every critical condition** |
+## Activity 1 — Select a suitable service model
 
-**Critical conditions:** no public private grades, no credential exposure, no billable action without authorisation, no claims of tested restoration without evidence. A competent human assessor must review artefacts and record official outcomes using an authenticated system.
+**Activity ID:** `SKW-BEG-CLD-101-A01`
+
+**Available marks:** 15
+
+**Minimum to pass:** 11
+
+**Outcomes assessed:** 1 and 2 — service choices, trade-offs and shared responsibility.
+
+**Independent input:** A fictional six-person training office needs a shared calendar, a public page containing approved course descriptions and a custom enrolment API. It has no staff available to patch server operating systems. A business manager approves spending and a named information owner approves what may be public. Compare these stipulated options: A is a ready-made subscription calendar; B runs the office's application code while the provider manages the operating system; C supplies a virtual machine whose operating system and application the office must manage. No real vendor price or availability claim is supplied.
+
+**Your task:** Classify A, B and C as SaaS, PaaS or IaaS. Match the calendar and custom API to suitable options, with reasons. Identify customer duties that remain for each chosen option, explain one trade-off and list one fact still needed before a purchasing decision.
+
+**Evidence to submit:** A three-option comparison table and a short recommendation naming the decision and information owners. Use this brief only.
+
+**Critical checks:** Do not claim that a provider takes over all customer data/access responsibility or that spending has been approved; do not purchase or deploy a service.
+
+| Criterion | Marks |
+|---|---:|
+| Correctly classifies all three supplied service models | 3 |
+| Matches the calendar and API needs to defensible options | 3 |
+| Assigns remaining customer data, identity and configuration duties | 3 |
+| Explains a relevant operational trade-off and an unresolved decision input | 3 |
+| Names the approval owners and recognises the office's staffing constraint | 3 |
+
+## Activity 2 — Draw a public/private boundary and permission matrix
+
+**Activity ID:** `SKW-BEG-CLD-101-A02`
+
+**Available marks:** 25
+
+**Minimum to pass:** 18
+
+**Outcomes assessed:** 2, 3 and 4 — responsibility, networking and identity.
+
+**Independent input:** A fictional learning portal has public course descriptions and private grades. A student may read only their own grades. An instructor may update grades only for an assigned class. A platform administrator maintains service configuration but has no routine grading role. The proposed components are a public browser, static web delivery/CDN, identity service, authenticated API, restricted database, backup storage and administrative access path. The design must tolerate loss of one availability zone; no active second region is required by the brief.
+
+**Your task:** Draw or describe the components, data flows and trust boundaries. Place enforcement at the API/data layer as well as the interface. Explain a zone-resilient arrangement and its limits. Provide a student/instructor/administrator permission matrix and one denied example for each role. Assign responsibility for access approval and platform configuration.
+
+**Evidence to submit:** An annotated architecture with a text alternative, a three-role matrix, three denied examples and a shared-responsibility note. No diagram from another activity is needed.
+
+**Critical checks:** Keep grades and backups private, deny access by default, avoid shared credentials, and keep administrative services outside the public learner path.
+
+| Criterion | Marks |
+|---|---:|
+| Includes all supplied components and labelled public/private data flows | 5 |
+| Enforces identity, ownership/class scope and least privilege beyond the interface | 5 |
+| Matrix and three denied examples correctly distinguish the supplied roles | 5 |
+| Explains zone resilience without claiming automatic protection from every regional outage | 5 |
+| Provides a clear text alternative, approval owner and responsibility boundaries | 5 |
+
+## Activity 3 — Check an illustrative budget and a recovery plan
+
+**Activity ID:** `SKW-BEG-CLD-101-A03`
+
+**Available marks:** 25
+
+**Minimum to pass:** 18
+
+**Outcomes assessed:** 5 and 6 — storage, recovery, cost and governance.
+
+**Independent input:** Use only these invented monthly quantities and rates: web hosting 1 unit at 12 currency units; API requests 40 blocks at 0.20; restricted database 1 unit at 18; backup storage 25 GB at 0.08 per GB; outbound transfer 50 GB at 0.10 per GB. There are no other costs in this exercise. The authorised planning ceiling is 50 currency units per month, with an alert at 40. The information owner requires an RPO of 24 hours and an RTO of 4 hours. A supplied simulation uses a backup taken at 18:00 on Day 1, an interruption at 12:00 on Day 2 and restored access at 15:00 on Day 2. An invented reference record has ID S-07 and grade 62; the restored copy also has ID S-07 and grade 62. The backup and restore were simulated, not performed on a real service.
+
+**Your task:** Calculate every cost line, total and remaining headroom. Explain what the alert does and does not enforce. Calculate simulated data age and recovery duration and compare them with the targets. Design a safe restore check using the supplied reference record and a restricted test location, including who may approve recovery and how test resources would be removed.
+
+**Evidence to submit:** Cost table, calculations, RPO/RTO comparison and a numbered simulated restore/check/cleanup procedure. Do not reuse another activity's architecture.
+
+**Critical checks:** Label rates as illustrative; do not imply that an alert is a hard spending cap; do not create billable resources or claim a real restore occurred; keep invented grades in the restricted test boundary.
+
+| Criterion | Marks |
+|---|---:|
+| Calculates line costs 12, 8, 18, 2 and 5 and a total of 45 | 5 |
+| Identifies 5 units of headroom, an exceeded alert threshold and the alert's limitation | 5 |
+| Calculates 18 hours of data age and 3 hours of recovery, within the stated targets | 5 |
+| Restore procedure checks the supplied record, authorised access and evidence before acceptance | 5 |
+| Names recovery approval, safe cleanup and simulation/price limitations | 5 |
+
+## Activity 4 — Evaluate six access and cost-control cases
+
+**Activity ID:** `SKW-BEG-CLD-101-A04`
+
+**Available marks:** 20
+
+**Minimum to pass:** 14
+
+**Outcomes assessed:** 3, 4, 5 and 6 — boundaries, denied access, recovery evidence and financial controls.
+
+**Independent input:** A fictional service permits public catalogue reading, student access only to the student's own grade and changes to billable resources only with a recorded approval. Private backup content must not be publicly readable. Its budget alert informs the owner but does not automatically stop consumption. Use the following observations as a tabletop simulation.
+
+| Case | Request or condition | Supplied simulated observation |
+|---|---|---|
+| P1 | Anonymous visitor requests an approved course description | HTTP 200 with public course text |
+| P2 | Signed-in student S-07 requests their own grade | Only S-07's grade is returned |
+| P3 | Approved recovery operator checks a restricted restored record | Reference ID and grade match; test access remains restricted |
+| N1 | Student S-07 requests S-08's grade | S-08's grade is returned |
+| N2 | Anonymous visitor requests a private backup | Access is denied without backup content |
+| N3 | No spending approval exists; a user requests a larger paid database | The resource is created and the owner receives only a budget notification |
+
+**Your task:** Write the expected safe outcome and pass/fail decision for each observation. Identify the two failed controls and specify a correction plus an observable retest result. Explain why N2 passes despite the denied request and why the budget notification does not make N3 acceptable.
+
+**Evidence to submit:** Six case records with expected outcome, supplied observation, decision and correction/retest where needed. Clearly identify the observations as supplied simulations.
+
+**Critical checks:** Do not call a real service, attempt cross-user access or provision a resource. Do not describe the failed access or spending controls as acceptable.
+
+| Criterion | Marks |
+|---|---:|
+| Specifies a clear safe expected result for all six cases | 4 |
+| Correctly passes P1, P2 and P3 against the stated policy | 4 |
+| Correctly fails N1 and N3 and passes the safe denial in N2 | 4 |
+| Corrections and retests address ownership enforcement and spending authorisation | 4 |
+| Explains notification versus prevention and the limits of tabletop evidence | 4 |
+
+## Activity 5 — Prepare an operations hand-off
+
+**Activity ID:** `SKW-BEG-CLD-101-A05`
+
+**Available marks:** 15
+
+**Minimum to pass:** 11
+
+**Outcomes assessed:** 1, 4, 5 and 6 — ownership, support and controlled improvement.
+
+**Independent input:** A fictional public information service is a proposed 30-day pilot. The service owner approves changes and spending; the information owner approves content and access; the support lead receives alerts and escalates incidents. It has an illustrative budget ceiling of 60 currency units, warning levels of 40 and 50, daily backups, a planned review on Day 25 and a proposed removal date of Day 30. Public content may remain archived, while any restricted test records must be removed according to an authorised retention decision. No launch approval, working alerts or successful restore evidence has been supplied.
+
+**Your task:** Write a concise hand-off describing responsibilities, monitoring signals, alert responses, access review and backup verification. Define a review/continue/stop decision for Day 25 and the approval/checklist for Day 30 removal. State what evidence is missing before launch and explain one cost, reliability or staffing trade-off.
+
+**Evidence to submit:** A role/action table, a short monitoring-and-escalation plan and a dated review/removal checklist. Use the supplied roles and dates; this is not an extension of a previous design.
+
+**Critical checks:** Do not claim the pilot is live or its backups are proven; do not authorise deletion of records without the information owner's retention decision; do not include credentials or create paid services.
+
+| Criterion | Marks |
+|---|---:|
+| Assigns change/spending, information/access and support decisions to the supplied owners | 3 |
+| Defines measurable availability, cost, access and backup-monitoring actions | 3 |
+| States a clear alert/escalation response and required launch evidence | 3 |
+| Makes Day 25 review and Day 30 removal conditional on recorded approvals and retention checks | 3 |
+| Explains one defensible trade-off and one limitation of the supplied evidence | 3 |
+
+## Review and resubmission
+
+Record each activity separately using the [rubric](./rubric.mdx). A competent reviewer marks the published criteria and all critical checks. Up to two guided retries use an equivalent new brief for the activity that needs correction; there is no requirement to combine accepted work into a project. Store minimal redacted or fictional evidence locally until an approved private submission route exists. Browser self-checks and local progress do not create an official pass or credential.
