@@ -1,6 +1,6 @@
 import React,{useEffect,useState} from 'react';
 import Link from '@docusaurus/Link';
-import {completedCourseSections,courseProgressSections} from '@site/src/data/beginnerAssessmentProgress';
+import {completedCourseSections,courseProgressSections,readCourseProgress} from '@site/src/data/beginnerAssessmentProgress';
 
 type Props={slug:'ai'|'cyber'|'it-support'|'microsoft-productivity'|'cloud'};
 const names={
@@ -27,8 +27,7 @@ export default function CourseCompletion({slug}:Props){
  useEffect(()=>{
   setReady(false);setCompleted([]);setQuiz(null);setName('');setStatus('');
   try{
-   const raw=localStorage.getItem('skw-maria-progress-beginner-'+slug);
-   if(raw)setCompleted(completedCourseSections(JSON.parse(raw),'beginner-'+slug));
+   setCompleted(completedCourseSections(readCourseProgress(localStorage,'beginner-'+slug),'beginner-'+slug));
   }catch{setStatus('Browser progress storage could not be read. You can still return to the lessons.')}
   setQuiz(readQuiz(slug));setReady(true);
  },[slug]);

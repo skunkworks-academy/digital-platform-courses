@@ -91,6 +91,21 @@ try {
       const persisted = await page.evaluate(key => JSON.parse(localStorage.getItem(key)), progressKey(slug));
       assert.equal(persisted['Capstone evidence'], true, 'Historical marker must remain available');
       await completion(page, slug, 15, true);
+      // Simulate the previous compiled application's overwrite of its 11 known labels.
+      await page.evaluate(({key, labels}) => {
+        const old = JSON.parse(localStorage.getItem(key));
+        const next = Object.fromEntries(labels.map(label => [label, old[label] === true]));
+        next['Module 1'] = false;
+        localStorage.setItem(key, JSON.stringify(next));
+      }, {key: progressKey(slug), labels: Object.keys(legacyProgress)});
+      await completion(page, slug, 14, false);
+      await visit(page, slug);
+      await tracker.getByText(/14 of 15 checkpoints/).waitFor();
+      for (let number = 1; number <= 5; number++) {
+        assert.equal(await tracker.getByLabel('Independent assessment ' + number, {exact: true}).isChecked(), true);
+      }
+      await tracker.getByLabel('Module 1', {exact: true}).check();
+      await completion(page, slug, 15, true);
       await visit(page, slug);
       await tracker.getByText(/15 of 15 checkpoints/).waitFor();
       await tracker.getByLabel('Independent assessment 5', {exact: true}).uncheck();
@@ -99,11 +114,12 @@ try {
       migrationCases++;
     }
     // A complete checklist must still require the recorded numeric quiz threshold.
+    await visit(page, 'ai');
+    const aiTracker = page.getByRole('region', {name: 'Self-paced course progress'});
+    await aiTracker.getByText(/14 of 15 checkpoints/).waitFor();
+    await aiTracker.getByLabel('Independent assessment 5', {exact: true}).check();
+    await aiTracker.getByText(/15 of 15 checkpoints/).waitFor();
     await page.evaluate(() => {
-      const key = 'skw-maria-progress-beginner-ai';
-      const progress = JSON.parse(localStorage.getItem(key));
-      progress['Independent assessment 5'] = true;
-      localStorage.setItem(key, JSON.stringify(progress));
       localStorage.setItem('skw-beginner-knowledge-v1:beginner-ai', JSON.stringify({correct: 9, total: 12, passed: true}));
     });
     await completion(page, 'ai', 15, false);
@@ -131,7 +147,7 @@ try {
   const blockedTracker = blockedPage.getByRole('region', {name: 'Self-paced course progress'});
   await blockedTracker.getByText('Browser storage is unavailable; this tracker may reset after refresh.').waitFor();
   await blockedTracker.getByLabel('Independent assessment 1', {exact: true}).check();
-  await blockedTracker.getByText('Progress updated for this session; persistent storage is blocked.').waitFor();
+  await blockedTracker.getByText('Browser storage could not be fully updated; some progress may not be saved.').waitFor();
   await completion(blockedPage, 'ai', 0, false);
   await blockedPage.getByText('Browser progress storage could not be read. You can still return to the lessons.').waitFor();
   await blocked.close();
@@ -139,4 +155,4 @@ try {
 } finally {
   await browser.close();
 }
-console.log('Independent assessment browser acceptance passed: ' + migrationCases + ' course/viewport migrations, 4 quiz-gate checks, 2 legacy-route checks and 1 blocked-storage case.');
+console.log('Independent assessment browser acceptance passed: ' + migrationCases + ' course/viewport migration and rollback-write recovery cases, 4 quiz-gate checks, 2 legacy-route checks and 1 blocked-storage case.');
